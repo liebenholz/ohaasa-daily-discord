@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-29",
+  "mode": "weekend",
+  "source_url": "https://www.tv-asahi.co.jp/goodmorning/uranai/",
+  "updated_at_kst": "2026-11-29T06:01:39",
+  "signs": {
+    "양자리": {
+      "rank": 1,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "ohitsuji",
+      "content_ja": "金運と物質運はバッチリ。早い者勝ちのアイテムが購入できて、欲しかったモノもゲットできそう。ホクホク気分の一日。",
+      "lucky_color_ja": "紫",
+      "lucky_item_ja": "映画館",
+      "ratings": {
+        "money": 6,
+        "love": 5,
+        "work": 5,
+        "health": 5
+      },
+      "content_ko": "금전운과 물질운이 아주 좋습니다. 선착순으로 판매되는 상품을 구매할 수 있고, 갖고 싶었던 물건도 손에 넣을 수 있을 것 같습니다. 기분이 한껏 들뜬 하루가 될 것입니다.",
+      "lucky_item_ko": "영화관",
+      "lucky_color_ko": "보라색"
+    },
+    "황소자리": {
+      "rank": 11,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "ousi",
+      "content_ja": "衝動をきっかけにした行為は失敗してしまう結果に。日を改めると良さそう。ビジネスでは進退が絡む事態に。",
+      "lucky_color_ja": "ゴールド",
+      "lucky_item_ja": "ポピュラー音楽",
+      "ratings": {
+        "money": 1,
+        "love": 3,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "충동에 휩쓸려 한 행동은 실패로 끝날 것입니다. 날짜를 다시 잡는 것이 좋을 듯합니다. 비즈니스에서는 진퇴가 걸린 상황이 벌어질 것입니다.",
+      "lucky_item_ko": "대중음악",
+      "lucky_color_ko": "골드"
+    },
+    "쌍둥이자리": {
+      "rank": 5,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "futago",
+      "content_ja": "コミュニティーの集まりに恋の予感。できるだけ参加しましょう。ショッピングではネット通販がお得感でいっぱい。",
+      "lucky_color_ja": "黄色",
+      "lucky_item_ja": "ツーリング",
+      "ratings": {
+        "money": 4,
+        "love": 5,
+        "work": 3,
+        "health": 3
+      },
+      "content_ko": "커뮤니티 모임에서 로맨스가 싹틀 조짐이 보입니다. 가능한 한 많이 참여하세요. 쇼핑은 온라인 쇼핑이 훨씬 알뜰합니다.",
+      "lucky_item_ko": "투어링",
+      "lucky_color_ko": "노란색"
+    },
+    "게자리": {
+      "rank": 9,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "kani",
+      "content_ja": "「我が道を行く」というスタンスを貫いてはダメ。周囲から反感を買うだけ。その場の空気を読んでからにしましょう。",
+      "lucky_color_ja": "オレンジ色",
+      "lucky_item_ja": "恋愛ドラマ",
+      "ratings": {
+        "money": 3,
+        "love": 3,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "“내 방식대로 가겠다”는 태도를 고수해서는 안 됩니다. 주변의 반감만 살 뿐입니다. 그 자리의 분위기를 파악한 뒤에 행동합시다.",
+      "lucky_item_ko": "연애 드라마",
+      "lucky_color_ko": "주황색"
+    },
+    "사자자리": {
+      "rank": 3,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "sisi",
+      "content_ja": "初挑戦するエクササイズは自分にピッタリ。効果にも期待。恋愛はアタックのチャンス。飾らない言葉が心に響く時。",
+      "lucky_color_ja": "ピンク",
+      "lucky_item_ja": "ＤＩＹ",
+      "ratings": {
+        "money": 3,
+        "love": 5,
+        "work": 4,
+        "health": 5
+      },
+      "content_ko": "처음 도전해 보는 운동이 나에게 딱 맞는다. 효과도 기대된다. 연애에서는 적극적으로 나설 기회다. 꾸밈없는 말이 마음에 와닿는 때다.",
+      "lucky_item_ko": "DIY",
+      "lucky_color_ko": "분홍색"
+    },
+    "처녀자리": {
+      "rank": 6,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "otome",
+      "content_ja": "イメージチェンジにお金を使うと良さそう。魅力が高まり、好影響が。すべてに対応すると出費が増加するので、無理のない範囲で。",
+      "lucky_color_ja": "シルバー",
+      "lucky_item_ja": "動物園",
+      "ratings": {
+        "money": 4,
+        "love": 4,
+        "work": 3,
+        "health": 3
+      },
+      "content_ko": "이미지 변신을 위해 돈을 쓰는 것이 좋을 것 같습니다. 매력이 높아져 긍정적인 영향을 미칠 것입니다. 모든 것에 대응하다 보면 지출이 늘어나므로, 무리하지 않는 범위 내에서 하세요.",
+      "lucky_item_ko": "동물원",
+      "lucky_color_ko": "실버"
+    },
+    "천칭자리": {
+      "rank": 4,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "tenbin",
+      "content_ja": "独創性に富んだプランが新しい風をもたらす暗示。ひらめいたら積極的にアウトプットを。応援してくれる人も多そう。",
+      "lucky_color_ja": "黒",
+      "lucky_item_ja": "キッチンカー",
+      "ratings": {
+        "money": 3,
+        "love": 4,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "독창성이 돋보이는 계획이 새로운 활력을 불어넣을 조짐입니다. 아이디어가 떠오르면 적극적으로 표현해 보세요. 응원해 줄 사람들도 많을 것 같습니다.",
+      "lucky_item_ko": "푸드트럭",
+      "lucky_color_ko": "검정"
+    },
+    "전갈자리": {
+      "rank": 10,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "sasori",
+      "content_ja": "公私ともに空回りしやすい時。行動すればするほど裏目に出る可能性大。精力的な動きは控えた方が無難です。",
+      "lucky_color_ja": "ネイビー",
+      "lucky_item_ja": "ギフトカード",
+      "ratings": {
+        "money": 3,
+        "love": 2,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "사생활과 업무 모두에서 헛돌기 쉬운 시기입니다. 행동하면 할수록 역효과가 날 가능성이 큽니다. 활발한 활동은 자제하는 편이 무난합니다.",
+      "lucky_item_ko": "기프트 카드",
+      "lucky_color_ko": "네이비"
+    },
+    "사수자리": {
+      "rank": 2,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "ite",
+      "content_ja": "オシャレな雑貨店を訪れてみて。好みの商品が手に入るなど、満足のいく買い物ができそう。心ときめくすてきな出会いも。",
+      "lucky_color_ja": "緑",
+      "lucky_item_ja": "民芸品",
+      "ratings": {
+        "money": 5,
+        "love": 5,
+        "work": 4,
+        "health": 4
+      },
+      "content_ko": "세련된 잡화점을 방문해 보세요. 마음에 드는 상품을 구할 수 있는 등 만족스러운 쇼핑을 할 수 있을 것 같습니다. 가슴 설레는 멋진 만남도 있을 거예요.",
+      "lucky_item_ko": "민예품",
+      "lucky_color_ko": "초록"
+    },
+    "염소자리": {
+      "rank": 7,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "yagi",
+      "content_ja": "足腰に疲れが出やすい日。何か症状が出たら無理をせず早めにケアを。つらい場合はマッサージを受けるのもあり。",
+      "lucky_color_ja": "赤",
+      "lucky_item_ja": "期間限定品",
+      "ratings": {
+        "money": 3,
+        "love": 4,
+        "work": 4,
+        "health": 2
+      },
+      "content_ko": "다리와 허리에 피로가 쉽게 쌓이는 날입니다. 어떤 증상이 나타나면 무리하지 말고 서둘러 관리하세요. 통증이 심할 때는 마사지를 받는 것도 좋은 방법입니다.",
+      "lucky_item_ko": "기간 한정 상품",
+      "lucky_color_ko": "빨강"
+    },
+    "물병자리": {
+      "rank": 8,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "mizugame",
+      "content_ja": "トレンド買いが増えるパターン。でもすぐに飽きてお蔵入りになりそう。実用性があるかを検討してから購入を。",
+      "lucky_color_ja": "ベージュ",
+      "lucky_item_ja": "空港",
+      "ratings": {
+        "money": 2,
+        "love": 4,
+        "work": 4,
+        "health": 2
+      },
+      "content_ko": "유행에 편승해 구매하는 경우가 늘어나는 패턴입니다. 하지만 금방 질려서 서랍 속에 처박힐 것 같네요. 실용성이 있는지 잘 따져본 뒤 구매하세요.",
+      "lucky_item_ko": "공항",
+      "lucky_color_ko": "베이지"
+    },
+    "물고기자리": {
+      "rank": 12,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "uo",
+      "content_ja": "配慮のない言葉は人を傷つける懸念が。思ったことをそのまま口にしてはダメ。ソフトな表現に変える気遣いが大切。",
+      "lucky_color_ja": "水色",
+      "lucky_item_ja": "道の駅",
+      "ratings": {
+        "money": 3,
+        "love": 2,
+        "work": 1,
+        "health": 2
+      },
+      "content_ko": "배려 없는 말은 상대방을 상처 입힐 우려가 있습니다. 생각나는 대로 말해서는 안 됩니다. 부드러운 표현으로 바꾸려는 배려가 중요합니다.",
+      "lucky_item_ko": "휴게소",
+      "lucky_color_ko": "하늘색"
+    }
+  }
+}
