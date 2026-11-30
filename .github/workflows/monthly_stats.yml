@@ -1,9 +1,9 @@
 name: Monthly Report
 
 on:
-  # schedule:
+  schedule:
     # 매월 28~31일 KST 12:23 (UTC 03:23) — 말일 판정은 monthly_stats.py가 수행
-    # - cron: '23 03 28-31 * *'
+    - cron: '15 00 28-31 * *'
   workflow_dispatch:
     inputs:
       target_month:
