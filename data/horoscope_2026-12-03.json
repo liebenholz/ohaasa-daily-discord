@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-03",
+  "mode": "weekday",
+  "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
+  "updated_at_kst": "2026-12-03T06:01:40",
+  "signs": {
+    "전갈자리": {
+      "rank": 1,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "scorpio",
+      "content_ja": "周りからの評価がグンとＵＰ！ あなたの力を存分に発揮してね 遠慮せずにどんどん動こう",
+      "lucky_item_ja": "茶色",
+      "content_ko": "주변의 평가가 확 올라갔네요! 당신의 능력을 마음껏 발휘해 보세요. 주저하지 말고 적극적으로 행동해 봅시다.",
+      "lucky_item_ko": "갈색"
+    },
+    "물고기자리": {
+      "rank": 2,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "pisces",
+      "content_ja": "作業がサクサクはかどる時 やるべき事を一気に片づけてね",
+      "lucky_item_ja": "紺色",
+      "content_ko": "일이 술술 풀릴 때, 해야 할 일을 한꺼번에 처리해 둬",
+      "lucky_item_ko": "감색"
+    },
+    "염소자리": {
+      "rank": 3,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "capricorn",
+      "content_ja": "うれしい出会いがある予感♥ 初めて行く場所にツキあり",
+      "lucky_item_ja": "のどあめ",
+      "content_ko": "기쁜 만남이 있을 것 같은 예감♥ 처음 가는 곳에서 행운이 따를 거예요",
+      "lucky_item_ko": "목캔디"
+    },
+    "사자자리": {
+      "rank": 4,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "leo",
+      "content_ja": "金運が上がるチャンス きょうは衝動買いをしてもＯＫ",
+      "lucky_item_ja": "白色",
+      "content_ko": "재물운이 오를 기회, 오늘은 충동구매를 해도 괜찮아요",
+      "lucky_item_ko": "흰색"
+    },
+    "양자리": {
+      "rank": 5,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "aries",
+      "content_ja": "勝負事に強くなるかも 何でも挑戦するとＧＯＯＤ",
+      "lucky_item_ja": "カメラ",
+      "content_ko": "경쟁에서 강해질지도 몰라요. 무엇이든 도전해 보는 게 좋아요.",
+      "lucky_item_ko": "카메라"
+    },
+    "쌍둥이자리": {
+      "rank": 6,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "gemini",
+      "content_ja": "魅力が高まり注目の的に 好きな人にアプローチしてね",
+      "lucky_item_ja": "水色",
+      "content_ko": "매력이 더욱 돋보이며 주목을 받고 있으니, 마음에 드는 사람에게 먼저 다가가 보세요",
+      "lucky_item_ko": "하늘색"
+    },
+    "게자리": {
+      "rank": 7,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "cancer",
+      "content_ja": "心身ともにリフレッシュできるよ スポーツを楽しむと良いかも",
+      "lucky_item_ja": "ペンケース",
+      "content_ko": "몸과 마음 모두 상쾌해질 수 있어. 스포츠를 즐겨보는 것도 좋을 것 같아.",
+      "lucky_item_ko": "필통"
+    },
+    "처녀자리": {
+      "rank": 8,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "virgo",
+      "content_ja": "欲張りになり運気ダウン 相手に求めすぎるのはやめて",
+      "lucky_item_ja": "りんご",
+      "content_ko": "욕심을 부리면 운이 떨어진다. 상대방에게 너무 많은 것을 바라지 말자.",
+      "lucky_item_ko": "사과"
+    },
+    "황소자리": {
+      "rank": 9,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "taurus",
+      "content_ja": "トラブルに巻き込まれるかも お金の貸し借りはしないように",
+      "lucky_item_ja": "黒色",
+      "content_ko": "문제에 휘말릴 수도 있으니 돈을 빌려주거나 빌리지 않도록 하세요",
+      "lucky_item_ko": "검은색"
+    },
+    "천칭자리": {
+      "rank": 10,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "libra",
+      "content_ja": "身勝手な振る舞いに注意 思いやりの心を大切に",
+      "lucky_item_ja": "パエリア",
+      "content_ko": "제멋대로인 행동에 주의하고, 배려하는 마음을 소중히 여기자",
+      "lucky_item_ko": "파에야"
+    },
+    "물병자리": {
+      "rank": 11,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "aquarius",
+      "content_ja": "仕事でミスをしてしまいそう まずはすぐに謝ってね",
+      "lucky_item_ja": "雑誌",
+      "content_ko": "일하면서 실수할 것 같아. 우선 바로 사과해 줘.",
+      "lucky_item_ko": "잡지"
+    },
+    "사수자리": {
+      "rank": 12,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "sagittarius",
+      "content_ja": "仲間に甘えすぎていない？ 何でも人任せにするのはＮＧ 自分のやるべき事に向き合って",
+      "lucky_item_ja": "ダンベル",
+      "content_ko": "동료들에게 너무 의존하고 있지는 않은가? 모든 일을 남에게 떠넘기는 것은 금물이다. 자신이 해야 할 일에 정면으로 맞서야 한다.",
+      "lucky_item_ko": "덤벨"
+    }
+  }
+}
