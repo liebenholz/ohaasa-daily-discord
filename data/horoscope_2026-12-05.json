@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-05",
+  "mode": "weekend",
+  "source_url": "https://www.tv-asahi.co.jp/goodmorning/uranai/",
+  "updated_at_kst": "2026-12-05T06:01:40",
+  "signs": {
+    "양자리": {
+      "rank": 5,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "ohitsuji",
+      "content_ja": "ビジネスを通じて人脈が広がりそう。同じ誕生月なら相性もピッタリ。静かな音楽をＢＧＭにすると集中力もアップ。",
+      "lucky_color_ja": "赤",
+      "lucky_item_ja": "お取り寄せグルメ",
+      "ratings": {
+        "money": 3,
+        "love": 3,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "사업을 통해 인맥이 넓어질 것 같다. 같은 달에 태어난 사람이라면 궁합도 아주 잘 맞는다. 차분한 음악을 배경 음악으로 틀어두면 집중력도 높아진다.",
+      "lucky_item_ko": "온라인 주문 맛집",
+      "lucky_color_ko": "빨강"
+    },
+    "황소자리": {
+      "rank": 9,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "ousi",
+      "content_ja": "居心地のいい空間作りを大切に。気になっているところを整理すればスッキリ。夕食は近所の行きつけの店へ。",
+      "lucky_color_ja": "紫",
+      "lucky_item_ja": "一輪挿し",
+      "ratings": {
+        "money": 4,
+        "love": 2,
+        "work": 3,
+        "health": 2
+      },
+      "content_ko": "아늑한 공간을 만드는 것을 중요하게 생각합니다. 신경 쓰이는 부분을 정리하면 마음이 후련해집니다. 저녁 식사는 동네 단골 가게로 갑니다.",
+      "lucky_item_ko": "꽃 한 송이 꽃병",
+      "lucky_color_ko": "보라색"
+    },
+    "쌍둥이자리": {
+      "rank": 4,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "futago",
+      "content_ja": "腹八分目を心掛けて現状のスタイルをキープ。気軽に筋トレを始めてみると◎。思ったより長続きしそう。",
+      "lucky_color_ja": "青",
+      "lucky_item_ja": "和服",
+      "ratings": {
+        "money": 4,
+        "love": 3,
+        "work": 4,
+        "health": 5
+      },
+      "content_ko": "배가 80% 정도 차면 그만 먹는 것을心がけて 현재의 몸매를 유지하세요. 부담 없이 근력 운동을 시작해 보는 것도 좋습니다. 생각보다 오래 지속될 것 같아요.",
+      "lucky_item_ko": "기모노",
+      "lucky_color_ko": "파랑"
+    },
+    "게자리": {
+      "rank": 12,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "kani",
+      "content_ja": "夜ふかしや暴飲暴食は体の調子を悪化させます。心身のメンテナンスも必要な時。好きな俳優のドラマを観て、早めに就寝を。",
+      "lucky_color_ja": "緑",
+      "lucky_item_ja": "デザイン画",
+      "ratings": {
+        "money": 3,
+        "love": 2,
+        "work": 2,
+        "health": 1
+      },
+      "content_ko": "늦게까지 깨어 있거나 과식·과음은 몸 상태를 악화시킵니다. 심신의 관리도 필요한 때입니다. 좋아하는 배우가 출연하는 드라마를 보고 일찍 잠자리에 드세요.",
+      "lucky_item_ko": "디자인 도면",
+      "lucky_color_ko": "초록"
+    },
+    "사자자리": {
+      "rank": 3,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "sisi",
+      "content_ja": "予期せぬ展開から資金が手に入る時。不動産投資を研究するのもあり。親しい人の援助やサポートも期待できます。",
+      "lucky_color_ja": "オレンジ色",
+      "lucky_item_ja": "バレエ",
+      "ratings": {
+        "money": 5,
+        "love": 4,
+        "work": 3,
+        "health": 5
+      },
+      "content_ko": "예상치 못한 상황으로 자금을 마련하게 될 때입니다. 부동산 투자를 알아보는 것도 좋은 방법입니다. 가까운 사람의 도움이나 지원을 기대할 수도 있습니다.",
+      "lucky_item_ko": "발레",
+      "lucky_color_ko": "주황색"
+    },
+    "처녀자리": {
+      "rank": 8,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "otome",
+      "content_ja": "のんびりしていると時間はすぐに経過。「５分前行動」を心掛けて。家事を終えたら、夜はリラックスタイムを満喫。",
+      "lucky_color_ja": "水色",
+      "lucky_item_ja": "窓ふき",
+      "ratings": {
+        "money": 2,
+        "love": 4,
+        "work": 4,
+        "health": 2
+      },
+      "content_ko": "여유롭게 지내다 보면 시간은 금세 지나간다. ‘5분 일찍 행동하기’를 실천하자. 집안일을 마친 뒤에는 저녁에 휴식 시간을 만끽하자.",
+      "lucky_item_ko": "창문 닦기",
+      "lucky_color_ko": "하늘색"
+    },
+    "천칭자리": {
+      "rank": 6,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "tenbin",
+      "content_ja": "ワクワクする出来事がありそう。なるべく午前中に行動を起こすと◎。週末の午後はゆっくり過ごしましょう。",
+      "lucky_color_ja": "シルバー",
+      "lucky_item_ja": "ホットコーヒー",
+      "ratings": {
+        "money": 4,
+        "love": 3,
+        "work": 3,
+        "health": 4
+      },
+      "content_ko": "두근두근 설레는 일이 있을 것 같습니다. 가급적 오전 중에 행동에 나서는 것이 좋습니다. 주말 오후에는 여유롭게 보내세요.",
+      "lucky_item_ko": "뜨거운 커피",
+      "lucky_color_ko": "실버"
+    },
+    "전갈자리": {
+      "rank": 7,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "sasori",
+      "content_ja": "落ち着いて自分のペースでいけそう。年賀はがきの購入など、年末の準備は早めに済ませて。ランチは麺類がおすすめ。",
+      "lucky_color_ja": "ピンク",
+      "lucky_item_ja": "住所録",
+      "ratings": {
+        "money": 3,
+        "love": 4,
+        "work": 2,
+        "health": 4
+      },
+      "content_ko": "침착하게 자신의 페이스대로 지낼 수 있을 것 같다. 연하장 구입 등 연말 준비는 서둘러 끝내자. 점심으로는 면 요리를 추천한다.",
+      "lucky_item_ko": "주소록",
+      "lucky_color_ko": "분홍색"
+    },
+    "사수자리": {
+      "rank": 2,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "ite",
+      "content_ja": "周囲が賛同してくれるアイデアをひらめきそう。社交的でみんなの人気者に。ビンゴなどのゲームでうれしいご褒美も。",
+      "lucky_color_ja": "ベージュ",
+      "lucky_item_ja": "アナログ時計",
+      "ratings": {
+        "money": 5,
+        "love": 4,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "주변 사람들이 공감해 줄 만한 아이디어가 떠오를 것 같습니다. 사교적이어서 모두에게 인기가 많을 것입니다. 빙고 같은 게임에서 기분 좋은 보상도 받을 수 있습니다.",
+      "lucky_item_ko": "아날로그 시계",
+      "lucky_color_ko": "베이지"
+    },
+    "염소자리": {
+      "rank": 11,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "yagi",
+      "content_ja": "多忙すぎて体力が低下。予定通り作業が進まずイライラ気味。やることリストは余裕をもたせて、根を詰めないで。",
+      "lucky_color_ja": "黒",
+      "lucky_item_ja": "キャリーバッグ",
+      "ratings": {
+        "money": 3,
+        "love": 3,
+        "work": 1,
+        "health": 2
+      },
+      "content_ko": "너무 바빠서 체력이 떨어졌다. 예정대로 일이 진행되지 않아 짜증이 난다. 할 일 목록은 여유를 두고, 너무 무리하지 말자.",
+      "lucky_item_ko": "캐리어 가방",
+      "lucky_color_ko": "검정"
+    },
+    "물병자리": {
+      "rank": 1,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "mizugame",
+      "content_ja": "同世代間の交流が活性化します。ドレスアップして出かけるとすてきな出会いが。大切な人と外食すると良さそう。",
+      "lucky_color_ja": "黄色",
+      "lucky_item_ja": "クリスマスディナー",
+      "ratings": {
+        "money": 5,
+        "love": 5,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "동년배들 간의 교류가 활발해집니다. 멋지게 차려입고 외출하면 멋진 만남이 있을지도 모릅니다. 소중한 사람과 외식하는 것도 좋을 것 같습니다.",
+      "lucky_item_ko": "크리스마스 저녁 식사",
+      "lucky_color_ko": "노란색"
+    },
+    "물고기자리": {
+      "rank": 10,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "uo",
+      "content_ja": "何となく不安が増大。ネガティブ思考を払しょくするには環境を変えるのが手。カフェでひとりでのんびりしてみて。",
+      "lucky_color_ja": "グレー",
+      "lucky_item_ja": "ボランティア",
+      "ratings": {
+        "money": 4,
+        "love": 2,
+        "work": 2,
+        "health": 2
+      },
+      "content_ko": "왠지 모르게 불안감이 커진다. 부정적인 생각을 떨쳐내려면 환경을 바꾸는 게 좋다. 카페에서 혼자 느긋하게 시간을 보내 보자.",
+      "lucky_item_ko": "자원봉사",
+      "lucky_color_ko": "회색"
+    }
+  }
+}
