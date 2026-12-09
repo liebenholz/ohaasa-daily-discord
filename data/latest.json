@@ -1,128 +1,128 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "mode": "weekday",
   "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
-  "updated_at_kst": "2026-12-09T06:02:01",
+  "updated_at_kst": "2026-12-10T06:07:40",
   "signs": {
-    "사수자리": {
-      "rank": 1,
-      "sign_kr": "사수자리",
-      "sign_ja": "いて座",
-      "sign_key": "sagittarius",
-      "content_ja": "ステキな出会いに恵まれそう♥ お誘いがあれば参加してね 本音トークにツキあり",
-      "lucky_item_ja": "雑誌",
-      "content_ko": "멋진 만남이 있을 것 같아♥ 초대받으면 꼭 참여해 줘. 속마음을 털어놓는 대화에 행운이 따를 거야",
-      "lucky_item_ko": "잡지"
-    },
-    "사자자리": {
-      "rank": 2,
-      "sign_kr": "사자자리",
-      "sign_ja": "しし座",
-      "sign_key": "leo",
-      "content_ja": "あなたの願いがかなう時 周囲にアピールすると◎",
-      "lucky_item_ja": "黄土色",
-      "content_ko": "소원이 이루어질 때 주변 사람들에게 알리면 ◎",
-      "lucky_item_ko": "황토색"
-    },
-    "양자리": {
-      "rank": 3,
-      "sign_kr": "양자리",
-      "sign_ja": "おひつじ座",
-      "sign_key": "aries",
-      "content_ja": "物事が思いどおりの展開に 計画的な行動が幸運のカギ",
-      "lucky_item_ja": "豚肉",
-      "content_ko": "일이 뜻대로 풀리려면, 계획적인 행동이 행운의 열쇠입니다",
-      "lucky_item_ko": "돼지고기"
-    },
-    "천칭자리": {
-      "rank": 4,
-      "sign_kr": "천칭자리",
-      "sign_ja": "てんびん座",
-      "sign_key": "libra",
-      "content_ja": "頭の回転が速くなりそう 作業を一気に片づけてね",
-      "lucky_item_ja": "ＤＶＤ",
-      "content_ko": "머리가 더 빨라질 것 같아. 일을 단숨에 끝내 줘.",
-      "lucky_item_ko": "DVD"
-    },
     "쌍둥이자리": {
-      "rank": 5,
+      "rank": 1,
       "sign_kr": "쌍둥이자리",
       "sign_ja": "ふたご座",
       "sign_key": "gemini",
-      "content_ja": "アクティブに過ごせる日 前向きな姿勢がＧＯＯＤ",
-      "lucky_item_ja": "焼き肉",
-      "content_ko": "활기차게 보낼 수 있는 날, 긍정적인 태도가 GOOD",
-      "lucky_item_ko": "불고기"
+      "content_ja": "期待以上の成果をＧＥＴ！ ひらめきを信じて動いてみて 大胆なアクションにツキあり",
+      "lucky_item_ja": "タンドリーチキン",
+      "content_ko": "기대 이상의 성과를 얻었다! 직감을 믿고 행동해 보자. 과감한 행동에는 행운이 따른다.",
+      "lucky_item_ko": "탄두리 치킨"
     },
-    "물고기자리": {
-      "rank": 6,
-      "sign_kr": "물고기자리",
-      "sign_ja": "うお座",
-      "sign_key": "pisces",
-      "content_ja": "金運が好調でハッピー！ きょうは衝動買いをしてもＯＫ",
-      "lucky_item_ja": "クリーム色",
-      "content_ko": "재물운이 좋아서 기분이 최고! 오늘은 충동구매를 해도 괜찮아요",
-      "lucky_item_ko": "크림색"
+    "양자리": {
+      "rank": 2,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "aries",
+      "content_ja": "新たな恋が芽生えそう♥ 身近な人に縁があるかも",
+      "lucky_item_ja": "文庫本",
+      "content_ko": "새로운 사랑이 싹틀 것 같아요♥ 가까운 사람과 인연이 생길지도 몰라요",
+      "lucky_item_ko": "문고판"
     },
-    "염소자리": {
-      "rank": 7,
-      "sign_kr": "염소자리",
-      "sign_ja": "やぎ座",
-      "sign_key": "capricorn",
-      "content_ja": "成長のためのヒントをＧＥＴ 新しい事に挑戦すると良いかも",
-      "lucky_item_ja": "ダンベル",
-      "content_ko": "성장을 위한 팁을 얻어보세요. 새로운 일에 도전해 보는 것도 좋을 것 같아요.",
-      "lucky_item_ko": "덤벨"
-    },
-    "물병자리": {
-      "rank": 8,
-      "sign_kr": "물병자리",
-      "sign_ja": "みずがめ座",
-      "sign_key": "aquarius",
-      "content_ja": "スケジュール管理がおろそかに 約束を忘れていないか確認を",
-      "lucky_item_ja": "ほうれん草",
-      "content_ko": "일정 관리를 소홀히 하지 말고, 약속을 잊지 않았는지 확인해 보세요",
-      "lucky_item_ko": "시금치"
-    },
-    "전갈자리": {
-      "rank": 9,
-      "sign_kr": "전갈자리",
-      "sign_ja": "さそり座",
-      "sign_key": "scorpio",
-      "content_ja": "恋の邪魔が入りモヤモヤ… 感情的にならず話し合ってみて",
-      "lucky_item_ja": "カメラ",
-      "content_ko": "사랑에 방해가 생겨 속이 답답하다… 감정에 휩쓸리지 말고 대화를 나눠 보자",
-      "lucky_item_ko": "카메라"
-    },
-    "게자리": {
-      "rank": 10,
-      "sign_kr": "게자리",
-      "sign_ja": "かに座",
-      "sign_key": "cancer",
-      "content_ja": "対人関係でトラブル発生 皆との協調性を大切にしてね",
-      "lucky_item_ja": "金色",
-      "content_ko": "대인 관계에서 문제가 발생했다. 모두와 잘 어울리는 것을 중요하게 생각해야 한다.",
-      "lucky_item_ko": "금색"
+    "사자자리": {
+      "rank": 3,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "leo",
+      "content_ja": "買い物運が好調な日♪ 初めてのお店に行ってみては？",
+      "lucky_item_ja": "から揚げ",
+      "content_ko": "쇼핑 운이 좋은 날♪ 처음 가보는 가게에 한번 가보는 건 어떨까요?",
+      "lucky_item_ko": "가라아게"
     },
     "처녀자리": {
-      "rank": 11,
+      "rank": 4,
       "sign_kr": "처녀자리",
       "sign_ja": "おとめ座",
       "sign_key": "virgo",
-      "content_ja": "周りから指摘を受けガッカリ アドバイスは素直に聞くように",
-      "lucky_item_ja": "切手",
-      "content_ko": "주변에서 지적을 받아 실망했다. 조언은 겸허히 받아들여야 한다.",
-      "lucky_item_ko": "우표"
+      "content_ja": "皆から頼りにされるかも 無理のない範囲でサポートを",
+      "lucky_item_ja": "マンガ",
+      "content_ko": "모두가 나를 의지하게 될지도 몰라요. 무리하지 않는 선에서 도와주세요.",
+      "lucky_item_ko": "만화"
+    },
+    "사수자리": {
+      "rank": 5,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "sagittarius",
+      "content_ja": "悩み事がスッキリ解決 家族にアドバイスをもらうと◎",
+      "lucky_item_ja": "山菜",
+      "content_ko": "고민이 말끔히 해결된다. 가족에게 조언을 구하면 ◎",
+      "lucky_item_ko": "산나물"
+    },
+    "염소자리": {
+      "rank": 6,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "capricorn",
+      "content_ja": "ロマンチックなムードにドキドキ 好きな人のそばにいよう",
+      "lucky_item_ja": "紫色",
+      "content_ko": "로맨틱한 분위기에 두근두근, 좋아하는 사람 곁에 있자",
+      "lucky_item_ko": "보라색"
+    },
+    "게자리": {
+      "rank": 7,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "cancer",
+      "content_ja": "楽しい時間を過ごせるよ 友達と出掛けるとＧＯＯＤ",
+      "lucky_item_ja": "ポスター",
+      "content_ko": "즐거운 시간을 보낼 수 있어. 친구랑 나가면 GOOD",
+      "lucky_item_ko": "포스터"
+    },
+    "천칭자리": {
+      "rank": 8,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "libra",
+      "content_ja": "コミュニケーション能力がＵＰ 周りと積極的に交流を",
+      "lucky_item_ja": "レターセット",
+      "content_ko": "소통 능력 향상, 주변 사람들과 적극적으로 교류하기",
+      "lucky_item_ko": "편지 세트"
+    },
+    "물고기자리": {
+      "rank": 9,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "pisces",
+      "content_ja": "お金を使いすぎてしまう時 ストレス発散の買い物はＮＧ",
+      "lucky_item_ja": "パソコン",
+      "content_ko": "돈을 너무 많이 써버릴 때, 스트레스 해소를 위한 쇼핑은 금물",
+      "lucky_item_ko": "컴퓨터"
     },
     "황소자리": {
-      "rank": 12,
+      "rank": 10,
       "sign_kr": "황소자리",
       "sign_ja": "おうし座",
       "sign_key": "taurus",
-      "content_ja": "誰かに足を引っ張られるかも 一人でどうにかしようとせず 信頼できる仲間に助けを求めて",
-      "lucky_item_ja": "ブロッコリー",
-      "content_ko": "누군가 발목을 잡을지도 모릅니다. 혼자서 해결하려고 애쓰지 말고, 믿을 수 있는 동료에게 도움을 요청하세요.",
-      "lucky_item_ko": "브로콜리"
+      "content_ja": "忙しくなりアタフタ… ケアレスミスに気をつけてね",
+      "lucky_item_ja": "ぬいぐるみ",
+      "content_ko": "일이 바빠져서 허둥지둥… 부주의한 실수 조심해",
+      "lucky_item_ko": "봉제인형"
+    },
+    "전갈자리": {
+      "rank": 11,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "scorpio",
+      "content_ja": "八方美人な態度に注意が必要 意思表示はハッキリと",
+      "lucky_item_ja": "青色",
+      "content_ko": "사방팔방에게 잘 보이려는 태도에 주의해야 한다. 의사를 분명히 밝혀야 한다.",
+      "lucky_item_ko": "파란색"
+    },
+    "물병자리": {
+      "rank": 12,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "aquarius",
+      "content_ja": "厳しい現実に直面しガッカリ 今は我慢の時と割り切って 前向きな姿勢で運気好転",
+      "lucky_item_ja": "ブリしゃぶ",
+      "content_ko": "가혹한 현실에 직면해 실망했지만, 지금은 인내해야 할 때라고 마음의 준비를 하고, 긍정적인 자세로 운세를 반전시키자",
+      "lucky_item_ko": "방어 샤브샤브"
     }
   }
 }
