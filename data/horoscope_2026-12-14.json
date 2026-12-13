@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-14",
+  "mode": "weekday",
+  "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
+  "updated_at_kst": "2026-12-14T06:01:38",
+  "signs": {
+    "사수자리": {
+      "rank": 1,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "sagittarius",
+      "content_ja": "強力なサポートを得られるかも やりたかった事があれば 周りに伝えてみてね",
+      "lucky_item_ja": "黄色",
+      "content_ko": "강력한 지원을 받을 수도 있을 거야. 하고 싶은 일이 있다면 주변 사람들에게 말해 봐.",
+      "lucky_item_ko": "노란색"
+    },
+    "사자자리": {
+      "rank": 2,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "leo",
+      "content_ja": "あなたの願いがかなう予感♪ アクティブに動くとＧＯＯＤ",
+      "lucky_item_ja": "たこ焼き",
+      "content_ko": "당신의 소원이 이루어질 것 같은 예감♪ 적극적으로 움직이면 GOOD",
+      "lucky_item_ko": "타코야키"
+    },
+    "양자리": {
+      "rank": 3,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "aries",
+      "content_ja": "発想が自由に広がる時 思いついた事はどんどん提案を",
+      "lucky_item_ja": "チャーシュー",
+      "content_ko": "생각이 자유롭게 펼쳐질 때, 떠오른 아이디어는 주저 없이 제안하세요",
+      "lucky_item_ko": "차슈"
+    },
+    "쌍둥이자리": {
+      "rank": 4,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "gemini",
+      "content_ja": "魅力が輝きモテモテになりそう♥ ステキな恋が始まるかも！？",
+      "lucky_item_ja": "雑誌",
+      "content_ko": "매력이 빛나며 인기 만점이 될 것 같아요♥ 멋진 연애가 시작될지도 몰라요!?",
+      "lucky_item_ko": "잡지"
+    },
+    "게자리": {
+      "rank": 5,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "cancer",
+      "content_ja": "ためになるアドバイスをＧＥＴ ラッキーパーソンは目上の人",
+      "lucky_item_ja": "ステーキ",
+      "content_ko": "유익한 조언을 얻어보세요. 행운의 주인공은 윗사람입니다.",
+      "lucky_item_ko": "스테이크"
+    },
+    "물병자리": {
+      "rank": 6,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "aquarius",
+      "content_ja": "にぎやかで充実した１日に 気の合う仲間と過ごすと◎",
+      "lucky_item_ja": "ティーカップ",
+      "content_ko": "활기차고 알찬 하루를 마음이 통하는 친구들과 함께 보내면 ◎",
+      "lucky_item_ko": "찻잔"
+    },
+    "물고기자리": {
+      "rank": 7,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "pisces",
+      "content_ja": "眠っていた才能が開花 遠慮せずに自己アピールを",
+      "lucky_item_ja": "のどあめ",
+      "content_ko": "잠들어 있던 재능이 꽃피다. 주저하지 말고 자신을 어필하라.",
+      "lucky_item_ko": "목캔디"
+    },
+    "처녀자리": {
+      "rank": 8,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "virgo",
+      "content_ja": "直感に従うとうまくいく日 ピンときたらすぐに行動しよう",
+      "lucky_item_ja": "ピンク色",
+      "content_ko": "직감을 따를 때 일이 잘 풀리는 날. 뭔가 느낌이 오면 바로 행동으로 옮기자.",
+      "lucky_item_ko": "분홍색"
+    },
+    "전갈자리": {
+      "rank": 9,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "scorpio",
+      "content_ja": "疲れがたまっているみたい リフレッシュの時間をとってね",
+      "lucky_item_ja": "鍋焼きうどん",
+      "content_ko": "피로가 쌓인 것 같네요. 기분 전환할 시간을 좀 가지세요.",
+      "lucky_item_ko": "냄비에 끓인 우동"
+    },
+    "천칭자리": {
+      "rank": 10,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "libra",
+      "content_ja": "うわさ話に振り回されるかも 根拠のない話は聞き流して",
+      "lucky_item_ja": "お好み焼き",
+      "content_ko": "소문에 휘둘릴 수도 있으니, 근거 없는 이야기는 흘려듣자",
+      "lucky_item_ko": "오코노미야키"
+    },
+    "염소자리": {
+      "rank": 11,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "capricorn",
+      "content_ja": "怠けてしまい運気ダウン… 何でも人任せにするのはやめよう",
+      "lucky_item_ja": "緑色",
+      "content_ko": "게으름을 피우다 보니 운이 떨어졌다… 무슨 일이든 남에게만 맡기는 습관은 그만두자",
+      "lucky_item_ko": "초록색"
+    },
+    "황소자리": {
+      "rank": 12,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "taurus",
+      "content_ja": "恋の悩みを抱えてモヤモヤ 優柔不断な態度はＮＧ 自分の気持ちに素直になって",
+      "lucky_item_ja": "そばめし",
+      "content_ko": "연애 고민으로 마음이 답답하다면, 우유부단한 태도는 금물. 자신의 감정에 솔직해져라.",
+      "lucky_item_ko": "메밀밥"
+    }
+  }
+}
