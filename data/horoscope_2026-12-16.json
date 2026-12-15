@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-16",
+  "mode": "weekday",
+  "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
+  "updated_at_kst": "2026-12-16T06:01:40",
+  "signs": {
+    "물병자리": {
+      "rank": 1,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "aquarius",
+      "content_ja": "充実した１日を過ごせるよ♪ 趣味に没頭すると良いかも 自分の時間を楽しんでね",
+      "lucky_item_ja": "リュックサック",
+      "content_ko": "알찬 하루를 보낼 수 있을 거야♪ 취미에 푹 빠져보는 것도 좋을 것 같아. 나만의 시간을 마음껏 즐겨봐",
+      "lucky_item_ko": "배낭"
+    },
+    "쌍둥이자리": {
+      "rank": 2,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "gemini",
+      "content_ja": "勝負強さを発揮できる時 ひらめきを信じるとＧＯＯＤ",
+      "lucky_item_ja": "クリーム色",
+      "content_ko": "승부욕을 발휘할 수 있을 때, 직감을 믿으면 GOOD",
+      "lucky_item_ko": "크림색"
+    },
+    "사자자리": {
+      "rank": 3,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "leo",
+      "content_ja": "物事が思いどおりの展開に！ 計画的な行動が幸運のカギ",
+      "lucky_item_ja": "和菓子",
+      "content_ko": "일이 뜻대로 풀립니다! 계획적인 행동이 행운의 열쇠입니다",
+      "lucky_item_ko": "일본 전통 과자"
+    },
+    "양자리": {
+      "rank": 4,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "aries",
+      "content_ja": "自分磨きにうってつけの日 オシャレに力を入れてみて",
+      "lucky_item_ja": "紺色",
+      "content_ko": "자기 계발에 안성맞춤인 날, 패션에 신경을 써 보세요",
+      "lucky_item_ko": "감색"
+    },
+    "처녀자리": {
+      "rank": 5,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "virgo",
+      "content_ja": "耳寄りな情報をＧＥＴ 電話やメールにツキあり",
+      "lucky_item_ja": "ボールペン",
+      "content_ko": "유익한 정보를 얻었다. 전화나 메일로 행운이 찾아온다.",
+      "lucky_item_ko": "볼펜"
+    },
+    "사수자리": {
+      "rank": 6,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "sagittarius",
+      "content_ja": "ヤル気がわいてパワー全開 集中力を発揮すると◎",
+      "lucky_item_ja": "紫色",
+      "content_ko": "의욕이 솟아나고 기력이 넘치며, 집중력을 발휘하면 ◎",
+      "lucky_item_ko": "보라색"
+    },
+    "물고기자리": {
+      "rank": 7,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "pisces",
+      "content_ja": "心ときめく出来事が♥ 好きな人との会話を楽しんで",
+      "lucky_item_ja": "カルパッチョ",
+      "content_ko": "설레는 일이 생겼어요♥ 좋아하는 사람과 대화를 즐기며",
+      "lucky_item_ko": "카르파초"
+    },
+    "전갈자리": {
+      "rank": 8,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "scorpio",
+      "content_ja": "トラブルが発生するかも 誤解を招く言動に注意",
+      "lucky_item_ja": "コーヒーカップ",
+      "content_ko": "문제가 발생할 수도 있으니, 오해를 불러일으킬 수 있는 언행에 주의하세요",
+      "lucky_item_ko": "커피잔"
+    },
+    "천칭자리": {
+      "rank": 9,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "libra",
+      "content_ja": "周囲からの評価ダウン… 決められた事はしっかり守って",
+      "lucky_item_ja": "マカロニグラタン",
+      "content_ko": "주변의 평가가 떨어졌다… 정해진 일은 철저히 지키고",
+      "lucky_item_ko": "마카로니 그라탕"
+    },
+    "게자리": {
+      "rank": 10,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "cancer",
+      "content_ja": "言葉の裏を読んでしまいそう 素直に受け取って大丈夫",
+      "lucky_item_ja": "万年筆",
+      "content_ko": "말의 숨은 뜻을 읽어낼 것 같지만, 있는 그대로 받아들여도 괜찮아",
+      "lucky_item_ko": "만년필"
+    },
+    "황소자리": {
+      "rank": 11,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "taurus",
+      "content_ja": "個人プレーに走るのはＮＧ チームワークを意識してみてね",
+      "lucky_item_ja": "黄土色",
+      "content_ko": "개인 플레이에 치우치는 건 안 돼. 팀워크를 염두에 두도록 해 봐.",
+      "lucky_item_ko": "황토색"
+    },
+    "염소자리": {
+      "rank": 12,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "capricorn",
+      "content_ja": "ショックな事が起こるかも クヨクヨせずに切り替えて 前向きな気持ちを忘れずに",
+      "lucky_item_ja": "たこ焼き",
+      "content_ko": "충격적인 일이 일어날지도 모릅니다. 너무 고민하지 말고 마음을 다잡고, 긍정적인 마음을 잃지 마세요.",
+      "lucky_item_ko": "타코야키"
+    }
+  }
+}
