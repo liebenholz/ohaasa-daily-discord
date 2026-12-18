@@ -30,7 +30,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install playwright beautifulsoup4 requests
+          pip install playwright beautifulsoup4 requests pynacl   # pynacl: 프리뷰 단계가 api/index.py를 import
           playwright install --with-deps chromium
 
       - name: Run crawler & post to Discord
@@ -88,5 +88,5 @@ jobs:
         if: success()
         env:
           TEST_DISCORD_WEBHOOK: ${{ secrets.TEST_DISCORD_WEBHOOK }}
-        run: python tests/preview_webhook.py
+        run: python test/preview_webhook.py
         continue-on-error: true   # 프리뷰 실패해도 워크플로우는 성공 처리

@@ -19,6 +19,8 @@ DEBUG = os.environ.get("CRAWLER_DEBUG", "0") == "1"
 # 데이터 신선도 폴링
 MAX_RETRIES = 12          # 최대 12회
 RETRY_INTERVAL = 300      # 5분 간격 → 최대 약 1시간 대기
+MAX_CONSECUTIVE_ERRORS = 3   # 접속 에러(타임아웃·중계 502 등)가 연속 이만큼 나면 폴링을 멈추고 HTML 대체로 넘어감
+ERROR_RETRY_INTERVAL = 30    # 접속 에러 뒤 재시도 간격 (초) — 일시적 오류만 넘기고 실제 장애는 빨리 포기
 
 # 크롤링이 실패했을 때 대신 읽을 HTML 폴더 (브라우저로 저장한 평일/주말 페이지를 여기에 커밋)
 FALLBACK_DIR = "manual_html"
@@ -271,6 +273,15 @@ def _uses_relay(mode: str) -> bool:
     return mode == "weekend" and bool(os.environ.get("RELAY_URL"))
 
 
+def _route_label(mode: str) -> str:
+    """모니터링 알림의 '접속 경로' 문구. 주말인데 RELAY_URL이 없으면 바로 눈에 띄게 경고를 붙인다."""
+    if _uses_relay(mode):
+        return "도쿄 중계(Vercel hnd1) 경유"
+    if mode == "weekend":
+        return "직접 크롤링 (⚠️ RELAY_URL 미설정 — 주말 사이트는 일본 밖에서 막힘)"
+    return "직접 크롤링"
+
+
 def fetch_with_wait(url: str, selector: str, mode: str, today_iso: str) -> str:
     """오늘 데이터가 올라올 때까지 폴링하며 크롤"""
     prev_contents = load_previous_contents(today_iso)
@@ -280,9 +291,24 @@ def fetch_with_wait(url: str, selector: str, mode: str, today_iso: str) -> str:
     use_relay = _uses_relay(mode)
     if use_relay:
         print("🛰️  주말 사이트 — 도쿄 중계(Vercel hnd1) 경유")
+    elif mode == "weekend":
+        print("⚠️  주말인데 RELAY_URL이 없음 — 직접 크롤링 (일본 밖에서는 406으로 막힐 수 있음)")
 
+    consecutive_errors = 0
     for attempt in range(1, MAX_RETRIES + 1):
-        html = fetch_html_via_relay() if use_relay else fetch_html(url, selector)
+        # 접속 에러 한 번으로 폴링 전체가 끝나지 않도록 하되, 연속으로 나면 실제 장애로 보고 바로 넘긴다
+        try:
+            html = fetch_html_via_relay() if use_relay else fetch_html(url, selector)
+        except Exception as e:
+            consecutive_errors += 1
+            print(f"⚠️  접속 에러 (시도 {attempt}/{MAX_RETRIES}, 연속 {consecutive_errors}/{MAX_CONSECUTIVE_ERRORS}): "
+                  f"{type(e).__name__}: {e}")
+            if consecutive_errors >= MAX_CONSECUTIVE_ERRORS or attempt == MAX_RETRIES:
+                raise
+            time.sleep(ERROR_RETRY_INTERVAL)
+            continue
+        consecutive_errors = 0
+
         if is_fresh(html, mode, prev_contents):
             print(f"✅ 오늘 데이터 확인 (시도 {attempt}회)")
             return html
@@ -387,16 +413,16 @@ def get_html_with_fallback(mode: str, date_iso: str):
         fallback, reason = load_fallback_html(date_iso)
         if fallback is None:
             _notify_crawl("all_failed", error=f"{type(crawl_error).__name__}: {crawl_error}",
-                          fallback_reason=reason, run_key=date_iso, **common)
+                          fallback_reason=reason, run_key=date_iso, route=_route_label(mode), **common)
             crawl_error.monitor_notified = True  # 진입점에서 모니터링 알림을 중복으로 보내지 않도록
             raise
         fb_mode, fb_html, fb_path = fallback
         print(f"🗂️  {fb_path}({label(fb_mode)} 사이트 구조)로 대체해서 진행합니다")
         _notify_crawl("fallback_ok", error=f"{type(crawl_error).__name__}: {crawl_error}",
-                      fallback_file=fb_path, fallback_label=label(fb_mode), **common)
+                      fallback_file=fb_path, fallback_label=label(fb_mode), route=_route_label(mode), **common)
         return fb_mode, fb_html, True
 
-    _notify_crawl("crawl_ok", route="도쿄 중계(Vercel hnd1) 경유" if _uses_relay(mode) else "직접 크롤링", **common)
+    _notify_crawl("crawl_ok", route=_route_label(mode), **common)
     return mode, html, False
 
 
@@ -765,7 +791,8 @@ def send_discord(message, mode, run_key=None):
 # 진입점
 # ─────────────────────────────────────────────
 if __name__ == "__main__":
-    today = datetime.utcnow() + timedelta(hours=3)
+    # 요일 판정은 날짜(get_date_iso)와 같은 KST 기준 — 예전 UTC+3 기준은 KST 06시 전 실행에서 하루 밀렸다
+    today = datetime.utcnow() + timedelta(hours=9)
     mode = "weekday" if today.weekday() < 5 else "weekend"
     date_iso = get_date_iso()
 

@@ -326,10 +326,14 @@ def notify_crawl_result(
             lines.append(f"접속 경로: {route}")
     elif outcome == "fallback_ok":
         title, color = "⚠️ 기준 웹페이지 접근 실패 → HTML 파일로 대체", 0xE67E22
+        if route:
+            lines.append(f"접속 경로: {route}")
         lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
         lines.append(f"대체 파일: `{fallback_file}` ({fallback_label} 사이트 구조)")
     elif outcome == "all_failed":
         title, color = "🚨 기준 웹페이지 및 HTML 파일 접근 실패", 0xE74C3C
+        if route:
+            lines.append(f"접속 경로: {route}")
         lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
         lines.append(f"HTML 파일: {_one_line(fallback_reason or '확인 불가', 500)}")
         lines.append(f"→ 서버 채널에는 아무 메시지도 발송되지 않습니다.{_unsent_count(run_key)}")
