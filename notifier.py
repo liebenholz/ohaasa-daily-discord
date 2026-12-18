@@ -275,6 +275,25 @@ def _one_line(text, limit: int) -> str:
     return flat if len(flat) <= limit else flat[: limit - 1] + "…"
 
 
+def _unsent_count(run_key: str | None) -> str:
+    """' (등록 N개 중 M개 미발송)' 문구. 오늘 이미 순위를 받은 서버는 뺀다. 조회 실패 시 빈 문자열."""
+    try:
+        entries = list_channel_entries()
+    except Exception as e:
+        print(f"⚠️  등록 채널 목록 조회 실패 — 미발송 수 생략: {e}")
+        return ""
+
+    sent_guild_ids = set()
+    if run_key:
+        try:
+            sent_guild_ids = get_sent_guild_ids(run_key)
+        except Exception as e:
+            print(f"⚠️  발송 이력 조회 실패 — 전체를 미발송으로 계산: {e}")
+
+    unsent = sum(1 for guild_id, _ in entries if guild_id not in sent_guild_ids)
+    return f" (등록 {len(entries)}개 중 {unsent}개 미발송)"
+
+
 def notify_crawl_result(
     outcome: str,
     *,
@@ -286,13 +305,17 @@ def notify_crawl_result(
     fallback_file: str | None = None,
     fallback_label: str | None = None,
     fallback_reason: str | None = None,
+    run_key: str | None = None,
 ) -> None:
     """일일 크롤링 결과를 TEST_DISCORD_WEBHOOK(모니터링 채널)으로 알린다.
 
     outcome:
       "crawl_ok"    기준 웹페이지 접근 성공
       "fallback_ok" 기준 웹페이지 접근 실패 → HTML 파일로 대체 성공
-      "all_failed"  기준 웹페이지 및 HTML 파일 모두 실패 (서버 채널에는 크롤링 실패 메시지가 나간다)
+      "all_failed"  기준 웹페이지 및 HTML 파일 모두 실패
+      "run_failed"  HTML은 확보했지만 이후 처리(파싱·번역·저장 등)에서 실패
+    실패한 경우 등록 서버 채널에는 아무 메시지도 나가지 않는다. 이때 run_key(오늘 날짜)를 주면
+    오늘 이미 순위를 받은 서버를 빼고 미발송 서버 수를 같이 표시한다.
     """
     head = f"{target_label} 사이트 · {date_display}"
     lines = [head, target_url]
@@ -309,7 +332,11 @@ def notify_crawl_result(
         title, color = "🚨 기준 웹페이지 및 HTML 파일 접근 실패", 0xE74C3C
         lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
         lines.append(f"HTML 파일: {_one_line(fallback_reason or '확인 불가', 500)}")
-        lines.append("→ 서버 채널에는 크롤링 실패 메시지가 발송됩니다.")
+        lines.append(f"→ 서버 채널에는 아무 메시지도 발송되지 않습니다.{_unsent_count(run_key)}")
+    elif outcome == "run_failed":
+        title, color = "🚨 순위 처리 실패", 0xE74C3C
+        lines.append(f"실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
+        lines.append(f"→ 서버 채널에는 아무 메시지도 발송되지 않습니다.{_unsent_count(run_key)}")
     else:
         raise ValueError(f"알 수 없는 outcome: {outcome}")
 

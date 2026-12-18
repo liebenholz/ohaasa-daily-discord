@@ -372,8 +372,8 @@ def _notify_crawl(outcome: str, **kwargs):
 def get_html_with_fallback(mode: str, date_iso: str):
     """크롤링으로 HTML을 받고, 실패하면 FALLBACK_DIR의 오늘 날짜 HTML로 대체한다.
 
-    반환: (mode, html, from_fallback). 대체 파일이 없으면 원래 크롤링 예외를 그대로 다시 던져서
-    기존처럼 '크롤링 실패' 메시지가 나가게 한다. 대체 파일을 쓰면 mode는 파일 구조에서 읽은 값이다.
+    반환: (mode, html, from_fallback). 대체 파일이 없으면 원래 크롤링 예외를 그대로 다시 던진다
+    (등록 서버 채널에는 아무것도 보내지 않는다). 대체 파일을 쓰면 mode는 파일 구조에서 읽은 값이다.
     세 결과(크롤링 성공 / HTML 대체 성공 / 모두 실패) 모두 모니터링 채널로 알린다.
     """
     config = SIGN_CONFIG[mode]
@@ -387,7 +387,8 @@ def get_html_with_fallback(mode: str, date_iso: str):
         fallback, reason = load_fallback_html(date_iso)
         if fallback is None:
             _notify_crawl("all_failed", error=f"{type(crawl_error).__name__}: {crawl_error}",
-                          fallback_reason=reason, **common)
+                          fallback_reason=reason, run_key=date_iso, **common)
+            crawl_error.monitor_notified = True  # 진입점에서 모니터링 알림을 중복으로 보내지 않도록
             raise
         fb_mode, fb_html, fb_path = fallback
         print(f"🗂️  {fb_path}({label(fb_mode)} 사이트 구조)로 대체해서 진행합니다")
@@ -805,5 +806,13 @@ if __name__ == "__main__":
         send_discord(format_ranking_message(detail, prev_ranks), mode, run_key=date_iso)
 
     except Exception as e:
-        send_discord(f"❌ 크롤링 중 에러 발생 ({mode}): {e}", mode, run_key=date_iso)
+        # ⭐ 등록 서버 채널에는 실패 메시지를 보내지 않는다 — 주석 처리 (삭제 아님, 복원 가능)
+        # send_discord(f"❌ 크롤링 중 에러 발생 ({mode}): {e}", mode, run_key=date_iso)
+        print(f"❌ 크롤링 중 에러 발생 ({mode}): {e}")
+        if not getattr(e, "monitor_notified", False):
+            # 크롤링 이후 단계(파싱·번역·저장 등)의 실패는 아직 알리지 않았으니 모니터링 채널로 보낸다
+            _notify_crawl("run_failed", error=f"{type(e).__name__}: {e}",
+                          target_label="주말" if mode == "weekend" else "평일",
+                          target_url=SIGN_CONFIG[mode]["url"], date_display=get_date_display(),
+                          run_key=date_iso)
         raise
