@@ -1,128 +1,224 @@
 {
-  "date": "2026-12-18",
-  "mode": "weekday",
-  "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
-  "updated_at_kst": "2026-12-18T06:01:48",
+  "date": "2026-12-19",
+  "mode": "weekend",
+  "source_url": "https://www.tv-asahi.co.jp/goodmorning/uranai/",
+  "updated_at_kst": "2026-12-19T06:19:55",
   "signs": {
     "양자리": {
-      "rank": 1,
+      "rank": 4,
       "sign_kr": "양자리",
       "sign_ja": "おひつじ座",
-      "sign_key": "aries",
-      "content_ja": "うれしい評価を得られるよ♪ 温めていた企画があれば 積極的にアピールしよう",
-      "lucky_item_ja": "ハーブ",
-      "content_ko": "기분 좋은 평가를 받을 수 있을 거야♪ 준비해 둔 기획이 있다면 적극적으로 어필해 보자",
-      "lucky_item_ko": "허브"
-    },
-    "전갈자리": {
-      "rank": 2,
-      "sign_kr": "전갈자리",
-      "sign_ja": "さそり座",
-      "sign_key": "scorpio",
-      "content_ja": "パワーがみなぎり活発に 大胆なアクションが◎",
-      "lucky_item_ja": "紺色",
-      "content_ko": "에너지가 넘치고 활기차며, 대담한 액션이 ◎",
-      "lucky_item_ko": "감색"
-    },
-    "게자리": {
-      "rank": 3,
-      "sign_kr": "게자리",
-      "sign_ja": "かに座",
-      "sign_key": "cancer",
-      "content_ja": "価値観の変わる出来事が…！ 新しい分野にチャレンジしてみて",
-      "lucky_item_ja": "ティーカップ",
-      "content_ko": "가치관이 바뀌게 되는 사건이…! 새로운 분야에 도전해 보자",
-      "lucky_item_ko": "찻잔"
-    },
-    "물고기자리": {
-      "rank": 4,
-      "sign_kr": "물고기자리",
-      "sign_ja": "うお座",
-      "sign_key": "pisces",
-      "content_ja": "魅力が高まり恋愛運ＵＰ♥ 好きな相手と進展があるかも",
-      "lucky_item_ja": "にしん",
-      "content_ko": "매력이 높아져 연애운이 상승♥ 마음에 드는 상대와 관계가 진전될지도 몰라요",
-      "lucky_item_ko": "청어"
-    },
-    "염소자리": {
-      "rank": 5,
-      "sign_kr": "염소자리",
-      "sign_ja": "やぎ座",
-      "sign_key": "capricorn",
-      "content_ja": "思わぬ幸運が舞い込む予感 年上の人と行動してみて",
-      "lucky_item_ja": "ピルケース",
-      "content_ko": "예기치 못한 행운이 찾아올 것 같은 예감. 연상인 사람과 함께 시간을 보내 보세요.",
-      "lucky_item_ko": "약통"
+      "sign_key": "ohitsuji",
+      "content_ja": "お得感たっぷりの買い物に大満足。お気に入りのブランドは福袋の予約も忘れずに。ランチは肉料理でスタミナを。",
+      "lucky_color_ja": "ピンク",
+      "lucky_item_ja": "オーディオグッズ",
+      "ratings": {
+        "money": 5,
+        "love": 4,
+        "work": 4,
+        "health": 3
+      },
+      "content_ko": "가성비 만점인 쇼핑에 대만족. 마음에 드는 브랜드의 복주머니 예약도 잊지 마세요. 점심은 고기 요리로 기력을 보충하세요.",
+      "lucky_item_ko": "오디오 용품",
+      "lucky_color_ko": "분홍색"
     },
     "황소자리": {
-      "rank": 6,
+      "rank": 7,
       "sign_kr": "황소자리",
       "sign_ja": "おうし座",
-      "sign_key": "taurus",
-      "content_ja": "お得な買い物ができる日 ポイントカードをチェック",
-      "lucky_item_ja": "五穀米",
-      "content_ko": "알뜰하게 쇼핑할 수 있는 날, 포인트 카드를 확인해 보세요",
-      "lucky_item_ko": "오곡밥"
-    },
-    "사자자리": {
-      "rank": 7,
-      "sign_kr": "사자자리",
-      "sign_ja": "しし座",
-      "sign_key": "leo",
-      "content_ja": "インスピレーションがさえる時 アクティブな姿勢にツキあり",
-      "lucky_item_ja": "黒色",
-      "content_ko": "영감이 솟아날 때, 적극적인 태도에 행운이 따른다",
-      "lucky_item_ko": "검은색"
-    },
-    "천칭자리": {
-      "rank": 8,
-      "sign_kr": "천칭자리",
-      "sign_ja": "てんびん座",
-      "sign_key": "libra",
-      "content_ja": "頑張りすぎて疲れ気味 今は無理せずひと休みしよう",
-      "lucky_item_ja": "パソコン",
-      "content_ko": "너무 무리해서 좀 지친 것 같아. 지금은 무리하지 말고 잠시 쉬자.",
-      "lucky_item_ko": "컴퓨터"
+      "sign_key": "ousi",
+      "content_ja": "疲れを感じたら無理をせず休みましょう。好きな香りは癒やし効果バツグン。夜はお風呂でのんびりリラックス。",
+      "lucky_color_ja": "茶色",
+      "lucky_item_ja": "クリスマスカード",
+      "ratings": {
+        "money": 4,
+        "love": 4,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "피로를 느끼면 무리하지 말고 휴식을 취합시다. 좋아하는 향은 치유 효과가 탁월합니다. 밤에는 목욕을 하며 느긋하게 휴식을 취하세요.",
+      "lucky_item_ko": "크리스마스 카드",
+      "lucky_color_ko": "갈색"
     },
     "쌍둥이자리": {
-      "rank": 9,
+      "rank": 3,
       "sign_kr": "쌍둥이자리",
       "sign_ja": "ふたご座",
-      "sign_key": "gemini",
-      "content_ja": "恋のライバルに邪魔をされるかも 友達に相談するとＧＯＯＤ",
-      "lucky_item_ja": "グレー",
-      "content_ko": "사랑의 라이벌에게 방해를 받을지도 모른다. 친구에게 상담하는 것이 좋다.",
-      "lucky_item_ko": "회색"
+      "sign_key": "futago",
+      "content_ja": "リーダータイプの人と縁がありそう。サポートしてあげることで恋愛関係に発展も。まずは信頼関係の構築が先。",
+      "lucky_color_ja": "ネイビー",
+      "lucky_item_ja": "飛行機",
+      "ratings": {
+        "money": 3,
+        "love": 5,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "리더형 사람과 인연이 생길 것 같다. 그 사람을 도와주면 연애 관계로 발전할 수도 있다. 우선은 신뢰 관계를 쌓는 것이 먼저다.",
+      "lucky_item_ko": "비행기",
+      "lucky_color_ko": "네이비"
     },
-    "물병자리": {
-      "rank": 10,
-      "sign_kr": "물병자리",
-      "sign_ja": "みずがめ座",
-      "sign_key": "aquarius",
-      "content_ja": "集中力が途切れがちに いつも以上に慎重な行動を",
-      "lucky_item_ja": "アスパラガス",
-      "content_ko": "집중력이 흐트러지기 쉬우니 평소보다 더 신중하게 행동하세요",
-      "lucky_item_ko": "아스파라거스"
+    "게자리": {
+      "rank": 12,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "kani",
+      "content_ja": "誤解が生じやすく、ケンカ腰になりがち。お互い言葉足らずにならないためにもコミュニケーションが重要です。",
+      "lucky_color_ja": "赤",
+      "lucky_item_ja": "ＩＤカード",
+      "ratings": {
+        "money": 2,
+        "love": 1,
+        "work": 3,
+        "health": 2
+      },
+      "content_ko": "오해가 생기기 쉽고, 다툼으로 번지기 쉽습니다. 서로 말이 부족하지 않도록 하기 위해서라도 의사소통이 중요합니다.",
+      "lucky_item_ko": "ID 카드",
+      "lucky_color_ko": "빨강"
     },
-    "사수자리": {
-      "rank": 11,
-      "sign_kr": "사수자리",
-      "sign_ja": "いて座",
-      "sign_key": "sagittarius",
-      "content_ja": "気持ちを抑え込みモヤモヤ 思いを素直に伝える事が大切",
-      "lucky_item_ja": "かっぱ巻き",
-      "content_ko": "감정을 억누르다 보면 마음이 답답해지니, 솔직한 마음을 전하는 것이 중요합니다",
-      "lucky_item_ko": "카파마키"
+    "사자자리": {
+      "rank": 1,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "sisi",
+      "content_ja": "心ときめく出会いがありそう。気になる場所に友人を誘って出かけてみて。運命を感じる瞬間にめぐりあえる予感。",
+      "lucky_color_ja": "黄色",
+      "lucky_item_ja": "ご当地ラーメン",
+      "ratings": {
+        "money": 5,
+        "love": 5,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "두근거리는 만남이 있을 것 같아요. 마음에 드는 장소에 친구를 데리고 나가 보세요. 운명을 느끼는 순간을 마주하게 될 것 같은 예감이 듭니다.",
+      "lucky_item_ko": "지역 특색 라멘",
+      "lucky_color_ko": "노란색"
     },
     "처녀자리": {
-      "rank": 12,
+      "rank": 9,
       "sign_kr": "처녀자리",
       "sign_ja": "おとめ座",
-      "sign_key": "virgo",
-      "content_ja": "誤解を招いてしまいそう 疑われそうな発言は控えて 誰にでも丁寧な対応を",
-      "lucky_item_ja": "オレンジ色",
-      "content_ko": "오해를 불러일으키거나 의심을 살 만한 발언은 삼가고, 누구에게나 정중하게 대하십시오.",
-      "lucky_item_ko": "주황색"
+      "sign_key": "otome",
+      "content_ja": "ダブルブッキングの心配が。スケジュールを見直してミスを防止。貴重品は常に同じ場所にしまうようにして。",
+      "lucky_color_ja": "ゴールド",
+      "lucky_item_ja": "年賀状書き",
+      "ratings": {
+        "money": 2,
+        "love": 3,
+        "work": 3,
+        "health": 3
+      },
+      "content_ko": "예약 중복이 걱정된다. 일정을 다시 확인하여 실수를 방지하자. 귀중품은 항상 같은 곳에 보관하도록 하자.",
+      "lucky_item_ko": "연하장 쓰기",
+      "lucky_color_ko": "골드"
+    },
+    "천칭자리": {
+      "rank": 11,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "tenbin",
+      "content_ja": "パートナーにちょっと期待しすぎ。ガッカリしたり幻滅したりする出来事が。気持ちの上で、すれ違いを起こしそう。",
+      "lucky_color_ja": "白",
+      "lucky_item_ja": "バラの花束",
+      "ratings": {
+        "money": 3,
+        "love": 1,
+        "work": 3,
+        "health": 2
+      },
+      "content_ko": "파트너에게 기대를 너무 많이 하고 있는 것 같아요. 실망하거나 환멸을 느끼게 되는 일이 생길 수 있어요. 감정적으로 서로 엇갈릴 것 같네요.",
+      "lucky_item_ko": "장미 꽃다발",
+      "lucky_color_ko": "흰색"
+    },
+    "전갈자리": {
+      "rank": 8,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "sasori",
+      "content_ja": "年末のイベントに参加するとＯＫ。新しい人脈を築くきっかけがつかめる時。意気投合してこれから長い付き合いに。",
+      "lucky_color_ja": "シルバー",
+      "lucky_item_ja": "五穀米",
+      "ratings": {
+        "money": 2,
+        "love": 4,
+        "work": 4,
+        "health": 2
+      },
+      "content_ko": "연말 행사에 참여하면 좋습니다. 새로운 인맥을 쌓을 기회를 잡을 수 있는 때입니다. 마음이 잘 맞아 앞으로 오랫동안 교류하게 될 것입니다.",
+      "lucky_item_ko": "오곡밥",
+      "lucky_color_ko": "실버"
+    },
+    "사수자리": {
+      "rank": 2,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "ite",
+      "content_ja": "異業種交流会やセミナーにツキあり。ビジネスにつながりそうな人と知り合いに。名刺を先に渡して自己アピールを。",
+      "lucky_color_ja": "オレンジ色",
+      "lucky_item_ja": "街歩きガイド",
+      "ratings": {
+        "money": 4,
+        "love": 4,
+        "work": 5,
+        "health": 5
+      },
+      "content_ko": "다른 업종 간의 교류회나 세미나에서 행운이 따를 것입니다. 비즈니스 연결이 될 것 같은 사람들과 인연을 맺으세요. 먼저 명함을 건네며 자신을 어필해 보세요.",
+      "lucky_item_ko": "거리 산책 가이드",
+      "lucky_color_ko": "주황색"
+    },
+    "염소자리": {
+      "rank": 10,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "yagi",
+      "content_ja": "承認欲求や主張が強すぎる傾向が。自慢話も多いと嫌われてしまいそう。孤立しないためにも空気を読んで対応を。",
+      "lucky_color_ja": "黒",
+      "lucky_item_ja": "和食",
+      "ratings": {
+        "money": 2,
+        "love": 3,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "인정받고 싶은 욕구나 자기주장이 지나치게 강한 경향이 있습니다. 자랑도 자주 하면 미움을 받을 수 있으니, 고립되지 않으려면 분위기를 잘 파악하여 대처하세요.",
+      "lucky_item_ko": "일식",
+      "lucky_color_ko": "검정"
+    },
+    "물병자리": {
+      "rank": 5,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "mizugame",
+      "content_ja": "家をキレイに掃除して運動不足を解消。意外にもパワーを消費してビックリ。食事で栄養をしっかり補給してください。",
+      "lucky_color_ja": "紫",
+      "lucky_item_ja": "チケット予約",
+      "ratings": {
+        "money": 4,
+        "love": 3,
+        "work": 3,
+        "health": 5
+      },
+      "content_ko": "집을 깨끗이 청소하며 운동 부족을 해소하세요. 의외로 많은 에너지를 소모해서 깜짝 놀랐습니다. 식사를 통해 영양을 충분히 보충해 주세요.",
+      "lucky_item_ko": "티켓 예약",
+      "lucky_color_ko": "보라색"
+    },
+    "물고기자리": {
+      "rank": 6,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "uo",
+      "content_ja": "クリスマスが近づいてロマンチックな雰囲気に。ケンカ中の人は仲直りのチャンス。自ら歩み寄ることが大事。",
+      "lucky_color_ja": "グレー",
+      "lucky_item_ja": "リサイクル",
+      "ratings": {
+        "money": 4,
+        "love": 2,
+        "work": 4,
+        "health": 4
+      },
+      "content_ko": "크리스마스가 다가오면서 로맨틱한 분위기가 감돌고 있습니다. 다투고 있는 사람이라면 화해할 기회입니다. 먼저 다가가서 화해하는 것이 중요합니다.",
+      "lucky_item_ko": "재활용",
+      "lucky_color_ko": "회색"
     }
   }
 }
