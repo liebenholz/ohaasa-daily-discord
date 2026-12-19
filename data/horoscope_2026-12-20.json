@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-20",
+  "mode": "weekend",
+  "source_url": "https://www.tv-asahi.co.jp/goodmorning/uranai/",
+  "updated_at_kst": "2026-12-20T06:01:43",
+  "signs": {
+    "양자리": {
+      "rank": 7,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "ohitsuji",
+      "content_ja": "筋力を鍛えるトレーニングにツキあり。軽いスクワットから始めましょう。余力があればウォーキングすると◎。",
+      "lucky_color_ja": "赤",
+      "lucky_item_ja": "ゆず湯",
+      "ratings": {
+        "money": 3,
+        "love": 3,
+        "work": 3,
+        "health": 4
+      },
+      "content_ko": "근력 강화 운동에 행운이 따릅니다. 가벼운 스쿼트부터 시작해 보세요. 여유가 있다면 걷기 운동을 하는 것이 좋습니다.",
+      "lucky_item_ko": "유자 목욕",
+      "lucky_color_ko": "빨강"
+    },
+    "황소자리": {
+      "rank": 3,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "ousi",
+      "content_ja": "いい予感がしたら行動あるのみ。恋愛のチャンスに恵まれて、すてきな出会いも期待できます。東の方角にラッキーが。",
+      "lucky_color_ja": "紫",
+      "lucky_item_ja": "リサイクルショップ",
+      "ratings": {
+        "money": 3,
+        "love": 5,
+        "work": 4,
+        "health": 5
+      },
+      "content_ko": "좋은 예감이 들면 행동으로 옮기기만 하면 됩니다. 연애의 기회가 찾아오고, 멋진 만남도 기대할 수 있습니다. 동쪽 방향에서 행운이 찾아옵니다.",
+      "lucky_item_ko": "중고품 가게",
+      "lucky_color_ko": "보라색"
+    },
+    "쌍둥이자리": {
+      "rank": 6,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "futago",
+      "content_ja": "いつもよりゆったりしたペースで。せっかちになると周囲もギスギス。時間を確保して自分を癒やすことが肝心。",
+      "lucky_color_ja": "オレンジ色",
+      "lucky_item_ja": "読書",
+      "ratings": {
+        "money": 4,
+        "love": 4,
+        "work": 3,
+        "health": 3
+      },
+      "content_ko": "평소보다 여유로운 속도로. 성급해지면 주변 분위기도 삐걱거리게 된다. 시간을 내어 자신을 치유하는 것이 중요하다.",
+      "lucky_item_ko": "독서",
+      "lucky_color_ko": "주황색"
+    },
+    "게자리": {
+      "rank": 4,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "kani",
+      "content_ja": "リーダーとしてみんなのまとめ役になれる時。地元の行事や活動も精力的に。自信を持って取り組めばＯＫ。",
+      "lucky_color_ja": "シルバー",
+      "lucky_item_ja": "ビデオ会議",
+      "ratings": {
+        "money": 3,
+        "love": 4,
+        "work": 5,
+        "health": 4
+      },
+      "content_ko": "리더로서 모두를 이끌어 나갈 수 있는 때입니다. 지역 행사나 활동에도 적극적으로 참여하세요. 자신감을 가지고 임하면 됩니다.",
+      "lucky_item_ko": "화상 회의",
+      "lucky_color_ko": "실버"
+    },
+    "사자자리": {
+      "rank": 11,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "sisi",
+      "content_ja": "おいしい話にだまされないで。知人の紹介でも怪しいと思ったら断ること。セールでも不要なモノは購入を見送りましょう。",
+      "lucky_color_ja": "白",
+      "lucky_item_ja": "美容院",
+      "ratings": {
+        "money": 1,
+        "love": 3,
+        "work": 2,
+        "health": 3
+      },
+      "content_ko": "좋은 조건에 속지 마세요. 지인의 소개라도 수상하다고 생각되면 거절하세요. 세일 중이라도 필요 없는 물건은 구매를 보류합시다.",
+      "lucky_item_ko": "미용실",
+      "lucky_color_ko": "흰색"
+    },
+    "처녀자리": {
+      "rank": 2,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "otome",
+      "content_ja": "恋愛面でチャンスが訪れそう。趣味の合う人と話が盛り上がる日。大切な人とはクリスマスデートを楽しんで。",
+      "lucky_color_ja": "黄色",
+      "lucky_item_ja": "天文台",
+      "ratings": {
+        "money": 4,
+        "love": 5,
+        "work": 4,
+        "health": 5
+      },
+      "content_ko": "연애 면에서 좋은 기회가 찾아올 것 같습니다. 취향이 맞는 사람과 대화가 잘 통하는 날입니다. 소중한 사람과 함께 크리스마스 데이트를 즐겨보세요.",
+      "lucky_item_ko": "천문대",
+      "lucky_color_ko": "노란색"
+    },
+    "천칭자리": {
+      "rank": 8,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "tenbin",
+      "content_ja": "友人や家族に欠点を指摘されそう。反発する前に冷静に振り返って。思い当たる節があれば素直に改善を。",
+      "lucky_color_ja": "緑",
+      "lucky_item_ja": "アウトレットモール",
+      "ratings": {
+        "money": 2,
+        "love": 4,
+        "work": 2,
+        "health": 4
+      },
+      "content_ko": "친구나 가족에게 단점을 지적받을 것 같다. 반발하기 전에 차분히 되돌아보라. 마음에 걸리는 점이 있다면 솔직하게 개선하라.",
+      "lucky_item_ko": "아울렛 몰",
+      "lucky_color_ko": "초록"
+    },
+    "전갈자리": {
+      "rank": 9,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "sasori",
+      "content_ja": "理想や完璧を求めて疲れ気味。相手を批判する言葉は避けましょう。せっかくの雰囲気を壊してしまう恐れ。",
+      "lucky_color_ja": "ベージュ",
+      "lucky_item_ja": "顔文字",
+      "ratings": {
+        "money": 3,
+        "love": 2,
+        "work": 3,
+        "health": 3
+      },
+      "content_ko": "이상이나 완벽을 추구하다 보니 다소 지쳐 있습니다. 상대방을 비판하는 말은 피합시다. 모처럼의 분위기를 망칠 우려가 있습니다.",
+      "lucky_item_ko": "이모티콘",
+      "lucky_color_ko": "베이지"
+    },
+    "사수자리": {
+      "rank": 10,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "ite",
+      "content_ja": "健康面での無理は禁物。大掃除も張り切りすぎるのは、けがのもと。足腰の痛みは軽視しないように注意して。",
+      "lucky_color_ja": "水色",
+      "lucky_item_ja": "シクラメン",
+      "ratings": {
+        "money": 3,
+        "love": 3,
+        "work": 2,
+        "health": 2
+      },
+      "content_ko": "건강에 무리를 주는 것은 금물입니다. 대청소도 너무 열을 올리면 부상의 원인이 될 수 있습니다. 다리와 허리의 통증을 가볍게 여기지 않도록 주의하세요.",
+      "lucky_item_ko": "시클라멘",
+      "lucky_color_ko": "하늘색"
+    },
+    "염소자리": {
+      "rank": 1,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "yagi",
+      "content_ja": "歳末バーゲンやセールをチェック。掘り出し物をゲットできて大満足。今夜はデリバリーや外食で済ませると良さそう。",
+      "lucky_color_ja": "ゴールド",
+      "lucky_item_ja": "高速バス",
+      "ratings": {
+        "money": 5,
+        "love": 5,
+        "work": 5,
+        "health": 5
+      },
+      "content_ko": "연말 바겐세일과 세일을 확인해 봤다. 알뜰한 물건을 구해서 대만족이다. 오늘 밤은 배달 음식이나 외식으로 해결하는 게 좋을 것 같다.",
+      "lucky_item_ko": "고속버스",
+      "lucky_color_ko": "골드"
+    },
+    "물병자리": {
+      "rank": 12,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "mizugame",
+      "content_ja": "気持ちが落ち着かなくてミスをしがち。年末の慌ただしさにのまれないようにして。数字の確認は厳しく。",
+      "lucky_color_ja": "ネイビー",
+      "lucky_item_ja": "レシート",
+      "ratings": {
+        "money": 2,
+        "love": 2,
+        "work": 1,
+        "health": 3
+      },
+      "content_ko": "마음이 안정되지 않아 실수를 하기 쉽다. 연말의 분주함에 휩쓸리지 않도록 주의하자. 숫자 확인은 철저히 하자.",
+      "lucky_item_ko": "영수증",
+      "lucky_color_ko": "네이비"
+    },
+    "물고기자리": {
+      "rank": 5,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "uo",
+      "content_ja": "好きな食材を持ち寄って鍋パーティーをすると◎。ワイワイにぎやかなひとときに身も心もほっこりしそう。",
+      "lucky_color_ja": "茶色",
+      "lucky_item_ja": "卓上コンロ",
+      "ratings": {
+        "money": 3,
+        "love": 4,
+        "work": 3,
+        "health": 5
+      },
+      "content_ko": "좋아하는 식재료를 각자 가져와 전골 파티를 열면 딱이에요. 왁자지껄한 즐거운 시간 속에서 몸과 마음이 모두 포근해질 것 같아요.",
+      "lucky_item_ko": "탁상용 가스레인지",
+      "lucky_color_ko": "갈색"
+    }
+  }
+}
