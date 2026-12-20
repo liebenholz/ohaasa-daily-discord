@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "mode": "weekday",
+  "source_url": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
+  "updated_at_kst": "2026-12-21T06:02:22",
+  "signs": {
+    "전갈자리": {
+      "rank": 1,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "scorpio",
+      "content_ja": "良い出会いに恵まれる予感 海外に関する所に縁があるかも 心をオープンにしてみて",
+      "lucky_item_ja": "紺色",
+      "content_ko": "좋은 만남이 있을 것 같은 예감이 듭니다. 해외와 관련된 곳에서 인연이 생길지도 모릅니다. 마음을 열어보세요.",
+      "lucky_item_ko": "감색"
+    },
+    "게자리": {
+      "rank": 2,
+      "sign_kr": "게자리",
+      "sign_ja": "かに座",
+      "sign_key": "cancer",
+      "content_ja": "これまでの努力が報われる時 あなたの評価も高まるよ",
+      "lucky_item_ja": "茶色",
+      "content_ko": "지금까지의 노력이 결실을 맺을 때, 당신의 평가도 높아질 거예요.",
+      "lucky_item_ko": "갈색"
+    },
+    "물고기자리": {
+      "rank": 3,
+      "sign_kr": "물고기자리",
+      "sign_ja": "うお座",
+      "sign_key": "pisces",
+      "content_ja": "ショッピングを楽しめそう 趣味の合う友達と出かけると◎",
+      "lucky_item_ja": "アンティークグッズ",
+      "content_ko": "쇼핑을 즐기기에 좋을 것 같아요. 취향이 맞는 친구와 함께 나가면 더 좋겠죠◎",
+      "lucky_item_ko": "골동품"
+    },
+    "황소자리": {
+      "rank": 4,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "taurus",
+      "content_ja": "アイデアが次々とわいてくるよ 思いついたら周りにアピールを",
+      "lucky_item_ja": "漬物",
+      "content_ko": "아이디어가 줄줄이 떠오르네. 생각나면 주변 사람들에게 어필해 봐.",
+      "lucky_item_ko": "절임"
+    },
+    "처녀자리": {
+      "rank": 5,
+      "sign_kr": "처녀자리",
+      "sign_ja": "おとめ座",
+      "sign_key": "virgo",
+      "content_ja": "とっておきの情報をＧＥＴ♪ 仲間の会話に耳を傾けてみて",
+      "lucky_item_ja": "オレンジ色",
+      "content_ko": "특별한 정보를 얻자♪ 친구들의 대화에 귀를 기울여 보자",
+      "lucky_item_ko": "주황색"
+    },
+    "양자리": {
+      "rank": 6,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "aries",
+      "content_ja": "状況を好転させるチャンス ピンチを切り抜けられるかも",
+      "lucky_item_ja": "ＤＶＤ",
+      "content_ko": "상황을 호전시킬 기회, 위기를 극복할 수도 있다",
+      "lucky_item_ko": "DVD"
+    },
+    "염소자리": {
+      "rank": 7,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "capricorn",
+      "content_ja": "将来について考えたい日 ポジティブシンキングがＧＯＯＤ",
+      "lucky_item_ja": "水色",
+      "content_ko": "미래에 대해 생각해 보고 싶은 날, 긍정적인 사고방식이 GOOD",
+      "lucky_item_ko": "하늘색"
+    },
+    "사자자리": {
+      "rank": 8,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "leo",
+      "content_ja": "物事が思いどおりに進みそう 計画的な行動にツキあり",
+      "lucky_item_ja": "しゃぶしゃぶ",
+      "content_ko": "일이 뜻대로 풀릴 것 같다. 계획적인 행동에 행운이 따른다.",
+      "lucky_item_ko": "샤브샤브"
+    },
+    "천칭자리": {
+      "rank": 9,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "libra",
+      "content_ja": "夢見がちになり運気ダウン もっと現実を見るように",
+      "lucky_item_ja": "雑誌",
+      "content_ko": "꿈만 꾸는 경향이 생겨 운세가 떨어진다. 좀 더 현실을 직시하도록 하자.",
+      "lucky_item_ko": "잡지"
+    },
+    "물병자리": {
+      "rank": 10,
+      "sign_kr": "물병자리",
+      "sign_ja": "みずがめ座",
+      "sign_key": "aquarius",
+      "content_ja": "人間関係のトラブル発生 丁寧なコミュニケーションを大切に",
+      "lucky_item_ja": "ボディバッグ",
+      "content_ko": "대인관계 문제 발생 시, 정중한 의사소통을 중요시해야 합니다",
+      "lucky_item_ko": "바디백"
+    },
+    "쌍둥이자리": {
+      "rank": 11,
+      "sign_kr": "쌍둥이자리",
+      "sign_ja": "ふたご座",
+      "sign_key": "gemini",
+      "content_ja": "ジェラシーを感じてモヤモヤ 誰かと自分を比較するのはやめよう",
+      "lucky_item_ja": "たらこ",
+      "content_ko": "질투심에 마음이 답답하다. 다른 사람과 나를 비교하는 건 그만두자.",
+      "lucky_item_ko": "명란"
+    },
+    "사수자리": {
+      "rank": 12,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "sagittarius",
+      "content_ja": "身勝手な振る舞いに注意 控えめな態度を心掛けよう 協調性を大事にしてね",
+      "lucky_item_ja": "ポイントカード",
+      "content_ko": "제멋대로인 행동에 주의하고, 겸손한 태도를 갖도록 노력하자. 협동심을 소중히 여기자.",
+      "lucky_item_ko": "포인트 카드"
+    }
+  }
+}
