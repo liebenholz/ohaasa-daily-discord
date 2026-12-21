@@ -1,9 +1,10 @@
 name: Monthly Report
 
 on:
-  schedule:
+  # ⭐ GitHub 스케줄 지연(최대 19시간+)으로 말일 판정 실패 위험 — 수동 실행으로 전환 (복원 시 아래 주석 해제)
+  # schedule:
     # 매월 28~31일 KST 09:15 (UTC 00:15) — 말일 판정은 monthly_stats.py가 수행
-    - cron: '15 00 28-31 * *'
+    # - cron: '15 00 28-31 * *'
   workflow_dispatch:
     inputs:
       target_month:

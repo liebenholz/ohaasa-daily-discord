@@ -1,9 +1,10 @@
 name: Annual Report
 
 on:
-  schedule:
+  # ⭐ GitHub 스케줄 지연(최대 19시간+)으로 말일 판정 실패 위험 — 수동 실행으로 전환 (복원 시 아래 주석 해제)
+  # schedule:
     # 매년 12월 31일 KST 09:18 (UTC 00:18) — 실제 연도 말일 판정은 annual_stats.py가 수행
-    - cron: '18 0 31 12 *'
+    # - cron: '18 0 31 12 *'
   workflow_dispatch:
     inputs:
       start_date:
