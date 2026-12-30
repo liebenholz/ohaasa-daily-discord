@@ -21,6 +21,9 @@ MAX_RETRIES = 12          # 최대 12회
 RETRY_INTERVAL = 300      # 5분 간격 → 최대 약 1시간 대기
 MAX_CONSECUTIVE_ERRORS = 3   # 접속 에러(타임아웃·중계 502 등)가 연속 이만큼 나면 폴링을 멈추고 HTML 대체로 넘어감
 ERROR_RETRY_INTERVAL = 30    # 접속 에러 뒤 재시도 간격 (초) — 일시적 오류만 넘기고 실제 장애는 빨리 포기
+# 갱신 대기는 아침 방송 시간대에만 의미가 있다. 이 시각(KST)이 지나면 더 기다리지 않고 다음 단계로 넘어간다
+# (낮에 수동 재실행해도 1시간씩 기다리지 않도록). 06:01 정기 실행은 이 시각까지 5분 간격으로 기다린다.
+POLL_DEADLINE_KST = (7, 30)
 
 # 크롤링이 실패했을 때 대신 읽을 HTML 폴더 (브라우저로 저장한 평일/주말 페이지를 여기에 커밋)
 FALLBACK_DIR = "manual_html"
@@ -282,6 +285,13 @@ def _route_label(mode: str) -> str:
     return "직접 크롤링"
 
 
+def _poll_deadline_passed(wait_seconds: int) -> bool:
+    """지금(KST)부터 wait_seconds 뒤가 오늘 POLL_DEADLINE_KST를 넘는지"""
+    kst = datetime.utcnow() + timedelta(hours=9)
+    deadline = kst.replace(hour=POLL_DEADLINE_KST[0], minute=POLL_DEADLINE_KST[1], second=0, microsecond=0)
+    return kst + timedelta(seconds=wait_seconds) > deadline
+
+
 def fetch_with_wait(url: str, selector: str, mode: str, today_iso: str) -> str:
     """오늘 데이터가 올라올 때까지 폴링하며 크롤"""
     prev_contents = load_previous_contents(today_iso)
@@ -312,9 +322,14 @@ def fetch_with_wait(url: str, selector: str, mode: str, today_iso: str) -> str:
         if is_fresh(html, mode, prev_contents):
             print(f"✅ 오늘 데이터 확인 (시도 {attempt}회)")
             return html
+        if attempt == MAX_RETRIES:
+            break
+        if _poll_deadline_passed(RETRY_INTERVAL):
+            deadline = f"{POLL_DEADLINE_KST[0]:02d}:{POLL_DEADLINE_KST[1]:02d}"
+            print(f"⏹️  아직 갱신 전 (시도 {attempt}회) — 다음 확인이 KST {deadline}을 넘어서 더 기다리지 않고 다음 단계로")
+            raise RuntimeError(f"오늘 데이터가 갱신되지 않음 (대기 마감 KST {deadline} — 추가 대기 생략, 시도 {attempt}회)")
         print(f"⏳ 아직 갱신 전 (시도 {attempt}/{MAX_RETRIES}) — {RETRY_INTERVAL}초 대기")
-        if attempt < MAX_RETRIES:
-            time.sleep(RETRY_INTERVAL)
+        time.sleep(RETRY_INTERVAL)
 
     raise RuntimeError(
         f"제한 시간({MAX_RETRIES * RETRY_INTERVAL // 60}분) 내에 오늘 데이터가 갱신되지 않음"
