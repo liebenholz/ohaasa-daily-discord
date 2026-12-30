@@ -320,6 +320,43 @@ def fetch_with_wait(url: str, selector: str, mode: str, today_iso: str) -> str:
         f"제한 시간({MAX_RETRIES * RETRY_INTERVAL // 60}분) 내에 오늘 데이터가 갱신되지 않음"
     )
 
+# 기준 사이트가 실패했을 때 확인할 반대쪽 사이트 (연말연시처럼 한쪽만 쉬는 날 대비)
+ALTERNATE_MODE = {"weekday": "weekend", "weekend": "weekday"}
+
+
+def fetch_alternate_today(mode: str, date_iso: str) -> str:
+    """반대쪽 사이트(mode)를 폴링 없이 확인해서 오늘자로 갱신돼 있으면 HTML을 돌려준다.
+
+    기준 사이트 폴링(최대 1시간)이 끝난 뒤라 여기서는 다시 오래 기다리지 않는다. 접속 에러만
+    MAX_CONSECUTIVE_ERRORS번까지 짧게 재시도한다. 오판을 막으려고 기준 사이트보다 엄격하게,
+    페이지 날짜 영역이 오늘이고 별자리 12개가 순위 1~12로 온전히 읽힐 때만 인정한다.
+    """
+    config = SIGN_CONFIG[mode]
+    label = "주말" if mode == "weekend" else "평일"
+    print(f"🔁 {label} 사이트의 오늘자 갱신 여부 확인 — {_route_label(mode)}")
+
+    for attempt in range(1, MAX_CONSECUTIVE_ERRORS + 1):
+        try:
+            html = fetch_html_via_relay() if _uses_relay(mode) else fetch_html(config["url"], config["selector"])
+            break
+        except Exception as e:
+            print(f"⚠️  {label} 사이트 접속 에러 ({attempt}/{MAX_CONSECUTIVE_ERRORS}): {type(e).__name__}: {e}")
+            if attempt == MAX_CONSECUTIVE_ERRORS:
+                raise
+            time.sleep(ERROR_RETRY_INTERVAL)
+
+    today_md = (int(date_iso[5:7]), int(date_iso[8:10]))
+    page_md = extract_page_date(html, mode)
+    if page_md != today_md:
+        shown = f"{page_md[0]}/{page_md[1]}" if page_md else "날짜 못 읽음"
+        raise RuntimeError(f"{label} 사이트도 오늘자로 갱신되지 않음 (페이지 {shown})")
+    detail = parse_horoscope_detail(html, mode)
+    if len(detail) != 12 or sorted(e["rank"] for e in detail.values()) != list(range(1, 13)):
+        raise RuntimeError(f"{label} 사이트 순위 12개를 온전히 읽지 못함 ({len(detail)}개)")
+    print(f"✅ {label} 사이트 오늘자({today_md[0]}/{today_md[1]}) 확인 — 이 사이트로 진행")
+    return html
+
+
 def _read_html_file(path: str) -> str:
     """저장된 HTML 파일을 읽는다. 브라우저 저장본은 보통 UTF-8이고, 아니면 일본어 인코딩(cp932)을 시도한다."""
     with open(path, "rb") as f:
@@ -396,11 +433,15 @@ def _notify_crawl(outcome: str, **kwargs):
 
 
 def get_html_with_fallback(mode: str, date_iso: str):
-    """크롤링으로 HTML을 받고, 실패하면 FALLBACK_DIR의 오늘 날짜 HTML로 대체한다.
+    """오늘 순위 HTML을 3단계로 확보한다.
 
-    반환: (mode, html, from_fallback). 대체 파일이 없으면 원래 크롤링 예외를 그대로 다시 던진다
-    (등록 서버 채널에는 아무것도 보내지 않는다). 대체 파일을 쓰면 mode는 파일 구조에서 읽은 값이다.
-    세 결과(크롤링 성공 / HTML 대체 성공 / 모두 실패) 모두 모니터링 채널로 알린다.
+      1) 기준 사이트(평일이면 평일, 주말이면 주말)를 폴링하며 크롤링
+      2) 실패하면(갱신 안 됨·접속 에러) 반대쪽 사이트가 오늘자로 갱신돼 있는지 확인 후 그쪽으로 진행
+      3) 그것도 안 되면 FALLBACK_DIR의 오늘 날짜 HTML로 대체 (기존 동작)
+
+    반환: (mode, html, from_fallback). mode는 실제로 쓴 사이트 기준이다(2·3단계면 바뀔 수 있음).
+    모두 실패하면 원래 크롤링 예외를 그대로 다시 던진다 (등록 서버 채널에는 아무것도 보내지 않는다).
+    네 결과(크롤링 성공 / 반대쪽 사이트 대체 / HTML 대체 / 모두 실패) 모두 모니터링 채널로 알린다.
     """
     config = SIGN_CONFIG[mode]
     label = lambda m: "주말" if m == "weekend" else "평일"
@@ -410,16 +451,32 @@ def get_html_with_fallback(mode: str, date_iso: str):
         html = fetch_with_wait(config["url"], config["selector"], mode, date_iso)
     except Exception as crawl_error:
         print(f"⚠️  크롤링 실패 — {type(crawl_error).__name__}: {crawl_error}")
+        error_text = f"{type(crawl_error).__name__}: {crawl_error}"
+
+        # 2단계: 반대쪽 사이트(평일↔주말)가 오늘자로 갱신돼 있으면 그쪽으로 진행
+        alt_mode = ALTERNATE_MODE[mode]
+        alt_info = {"alt_label": label(alt_mode), "alt_url": SIGN_CONFIG[alt_mode]["url"],
+                    "alt_route": _route_label(alt_mode)}
+        try:
+            alt_html = fetch_alternate_today(alt_mode, date_iso)
+        except Exception as alt_error:
+            alt_info["alt_reason"] = f"{type(alt_error).__name__}: {alt_error}"
+            print(f"⚠️  {label(alt_mode)} 사이트 대체 불가 — {alt_info['alt_reason']} → HTML 파일 확인")
+        else:
+            _notify_crawl("alternate_ok", error=error_text, route=_route_label(mode), **alt_info, **common)
+            return alt_mode, alt_html, False
+
+        # 3단계: manual_html/ 의 오늘 날짜 HTML (기존 동작)
         fallback, reason = load_fallback_html(date_iso)
         if fallback is None:
-            _notify_crawl("all_failed", error=f"{type(crawl_error).__name__}: {crawl_error}",
-                          fallback_reason=reason, run_key=date_iso, route=_route_label(mode), **common)
+            _notify_crawl("all_failed", error=error_text, fallback_reason=reason, run_key=date_iso,
+                          route=_route_label(mode), **alt_info, **common)
             crawl_error.monitor_notified = True  # 진입점에서 모니터링 알림을 중복으로 보내지 않도록
             raise
         fb_mode, fb_html, fb_path = fallback
         print(f"🗂️  {fb_path}({label(fb_mode)} 사이트 구조)로 대체해서 진행합니다")
-        _notify_crawl("fallback_ok", error=f"{type(crawl_error).__name__}: {crawl_error}",
-                      fallback_file=fb_path, fallback_label=label(fb_mode), route=_route_label(mode), **common)
+        _notify_crawl("fallback_ok", error=error_text, fallback_file=fb_path, fallback_label=label(fb_mode),
+                      route=_route_label(mode), **alt_info, **common)
         return fb_mode, fb_html, True
 
     _notify_crawl("crawl_ok", route=_route_label(mode), **common)

@@ -306,12 +306,17 @@ def notify_crawl_result(
     fallback_label: str | None = None,
     fallback_reason: str | None = None,
     run_key: str | None = None,
+    alt_label: str | None = None,
+    alt_url: str | None = None,
+    alt_route: str | None = None,
+    alt_reason: str | None = None,
 ) -> None:
     """일일 크롤링 결과를 TEST_DISCORD_WEBHOOK(모니터링 채널)으로 알린다.
 
     outcome:
-      "crawl_ok"    기준 웹페이지 접근 성공
-      "fallback_ok" 기준 웹페이지 접근 실패 → HTML 파일로 대체 성공
+      "crawl_ok"     기준 웹페이지 접근 성공
+      "alternate_ok" 기준 웹페이지 실패 → 반대쪽(평일↔주말) 사이트의 오늘자로 대체 성공
+      "fallback_ok"  기준 웹페이지·반대쪽 사이트 실패 → HTML 파일로 대체 성공
       "all_failed"  기준 웹페이지 및 HTML 파일 모두 실패
       "run_failed"  HTML은 확보했지만 이후 처리(파싱·번역·저장 등)에서 실패
     실패한 경우 등록 서버 채널에는 아무 메시지도 나가지 않는다. 이때 run_key(오늘 날짜)를 주면
@@ -324,17 +329,27 @@ def notify_crawl_result(
         title, color = "✅ 기준 웹페이지 접근 성공", 0x2ECC71
         if route:
             lines.append(f"접속 경로: {route}")
+    elif outcome == "alternate_ok":
+        title, color = f"🔁 기준 웹페이지 실패 → {alt_label} 사이트로 대체", 0xF1C40F
+        if route:
+            lines.append(f"접속 경로: {route}")
+        lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
+        lines.append(f"대체 사이트: {alt_url} ({alt_route}) — 오늘자 확인")
     elif outcome == "fallback_ok":
         title, color = "⚠️ 기준 웹페이지 접근 실패 → HTML 파일로 대체", 0xE67E22
         if route:
             lines.append(f"접속 경로: {route}")
         lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
+        if alt_reason:
+            lines.append(f"{alt_label} 사이트 대체 실패: `{_one_line(alt_reason, 200)}`")
         lines.append(f"대체 파일: `{fallback_file}` ({fallback_label} 사이트 구조)")
     elif outcome == "all_failed":
         title, color = "🚨 기준 웹페이지 및 HTML 파일 접근 실패", 0xE74C3C
         if route:
             lines.append(f"접속 경로: {route}")
         lines.append(f"크롤링 실패 원인: `{_one_line(error or '알 수 없음', 200)}`")
+        if alt_reason:
+            lines.append(f"{alt_label} 사이트 대체 실패: `{_one_line(alt_reason, 200)}`")
         lines.append(f"HTML 파일: {_one_line(fallback_reason or '확인 불가', 500)}")
         lines.append(f"→ 서버 채널에는 아무 메시지도 발송되지 않습니다.{_unsent_count(run_key)}")
     elif outcome == "run_failed":
