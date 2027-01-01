@@ -500,7 +500,7 @@ def get_html_with_fallback(mode: str, date_iso: str):
 
 def load_previous_contents(today_iso: str) -> dict:
     """오늘 이전 가장 최근 파일의 {별자리: content_ja} (2차 폴백용)"""
-    for path in sorted(glob.glob("data/horoscope_*.json"), reverse=True):
+    for path in sorted(glob.glob("data/**/horoscope_*.json", recursive=True), key=os.path.basename, reverse=True):
         d = os.path.basename(path)[10:20]
         if d < today_iso:
             try:
@@ -751,7 +751,7 @@ def load_previous_ranks(today_iso: str) -> dict:
 
     파일이 없으면(첫 실행 등) 빈 dict 반환 → 변동 표시 없이 동작.
     """
-    candidates = sorted(glob.glob("data/horoscope_*.json"))
+    candidates = sorted(glob.glob("data/**/horoscope_*.json", recursive=True), key=os.path.basename)
     prev_path = None
     for path in reversed(candidates):
         date_part = os.path.basename(path)[10:20]  # horoscope_YYYY-MM-DD.json

@@ -47,7 +47,7 @@ def load_period(start_iso: str, end_iso: str) -> list[dict]:
     반환: [{"date": "...", "ranks": {"양자리": 1, ...}}, ...]
     """
     days = []
-    for path in sorted(glob.glob("data/horoscope_*.json")):
+    for path in sorted(glob.glob("data/**/horoscope_*.json", recursive=True), key=os.path.basename):
         d = os.path.basename(path)[10:20]  # horoscope_YYYY-MM-DD.json
         if not (start_iso <= d <= end_iso):
             continue
