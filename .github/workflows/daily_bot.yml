@@ -20,7 +20,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90        # 폴링 최대 1시간 + 여유
+    timeout-minutes: 120       # 폴링 최대 1시간 + 예비 사이트 대기(KST 07:30까지) + 여유
     steps:
       - uses: actions/checkout@v4
 

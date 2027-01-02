@@ -76,6 +76,25 @@ def build_embed(sign_kr, data):
     emoji = {1: "🥇", 2: "🥈", 3: "🥉"}.get(rank, "🔹")
 
     content_ko = sign.get("content_ko") or "(번역 데이터가 준비되지 않았습니다)"
+
+    if mode == "mezamashi":
+        # 예비 사이트(めざましテレビ) — 방송 화면과 같은 형식:
+        # 순위·별자리 / 본문 / 🍀 색 / 포인트(1·12위는 럭키 퍼슨) / 🍀 럭키 메뉴(12위)
+        lines = [f"{emoji} **{rank}위 {sign_kr}**", "", content_ko]
+        lucky = " / ".join(v for v in (sign.get("lucky_color_ko"), sign.get("lucky_item_ko")) if v)
+        if lucky or sign.get("lucky_menu_ko"):
+            lines.append("")
+            if lucky:
+                lines.append(f"🍀 {lucky}")
+            if sign.get("lucky_menu_ko"):
+                lines.append(f"🍀 {sign['lucky_menu_ko']}")
+        return {
+            "title": f"✨ 오늘의 {sign_kr} 운세 ✨",
+            "description": "\n".join(lines),
+            "color": 0x9B59B6,
+            "footer": {"text": f"{data.get('date', '')} · 예비(메자마시) 기준"},
+        }
+
     lines = [content_ko]
 
     lucky_color_ko = sign.get("lucky_color_ko")

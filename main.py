@@ -78,7 +78,23 @@ SIGN_CONFIG = {
         # <p class="ttl-area">7月4日（Sat）の占い</p>
         "date_selectors": ["div.rank-area p.ttl-area", "p.ttl-area"],
     },
+    # ⭐ 예비 사이트 — 평일·주말 사이트와 HTML 파일이 모두 안 될 때 쓰는 めざましテレビ「ちいかわ占い」.
+    # 오하아사와는 다른 프로그램의 순위다. 사람용 페이지(url)는 운세가 이미지로만 올라와서,
+    # 같은 내용을 텍스트로 주는 후지TV 공식 데이터(json_url)를 읽는다. 일본 밖에서도 열린다.
+    # 방송은 월~토만 (일요일·휴방일은 갱신 없음), 갱신은 보통 KST 07:00 이후.
+    "mezamashi": {
+        "url": "https://mezamashi.media/feature/chiikawa-fortune-daily",
+        "json_url": "https://www.fujitv.co.jp/meza/uranai/data/uranai.json",
+        # 일본어 별자리명 → (sign_key, 한국어). 주말 사이트와 같은 키를 쓴다 (아래에서 채움)
+        "signs": {},
+    },
 }
+SIGN_CONFIG["mezamashi"]["signs"] = {
+    meta["ja"]: {"key": key, "kr": meta["kr"]} for key, meta in SIGN_CONFIG["weekend"]["signs"].items()
+}
+
+# 모니터링 알림·발송 footer에 쓰는 사이트 이름
+MODE_LABEL = {"weekday": "평일", "weekend": "주말", "mezamashi": "예비(메자마시)"}
 
 
 # ─────────────────────────────────────────────
@@ -372,6 +388,113 @@ def fetch_alternate_today(mode: str, date_iso: str) -> str:
     return html
 
 
+def _mezamashi_date_iso(data: dict):
+    """예비 사이트 데이터의 날짜('2027/01/02')를 'YYYY-MM-DD'로. 못 읽으면 None"""
+    m = re.search(r"(\d{4})\D+(\d{1,2})\D+(\d{1,2})", str(data.get("date") or ""))
+    return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else None
+
+
+def _mezamashi_text(value) -> str:
+    """줄바꿈(<br>)을 이어 붙이고 남은 태그·공백을 정리한다. 앞줄이 문장부호로 끝나지 않으면 한 칸 띄운다."""
+    from html import unescape
+    parts = [re.sub(r"<[^>]+>", "", p).strip() for p in re.split(r"<br\s*/?>", str(value or ""), flags=re.I)]
+    text = ""
+    for p in filter(None, parts):
+        text += p if (not text or text[-1] in "。！？!?」』…") else " " + p
+    return normalize_text(unescape(text))
+
+
+def parse_mezamashi(text: str) -> dict:
+    """예비 사이트(후지TV 공식 JSON)를 평일/주말과 같은 {별자리: entry} 구조로 바꾼다.
+
+    방송 화면과 같게 1·12위는 럭키 퍼슨, 2~11위는 럭키 포인트를 lucky_item으로 쓴다.
+    12위의 럭키 메뉴는 lucky_menu. 화면에 나오지 않는 값(1·12위의 포인트, 어드바이스)도 원문으로 남긴다.
+    """
+    data = json.loads(text)
+    signs = SIGN_CONFIG["mezamashi"]["signs"]
+    detail = {}
+    for item in data.get("ranking") or []:
+        meta = signs.get(str(item.get("name") or "").strip())
+        rank = item.get("rank")
+        if not meta or not isinstance(rank, int):
+            continue
+        person = _mezamashi_text(item.get("person"))
+        point = _mezamashi_text(item.get("point"))
+        entry = {
+            "rank": rank,
+            "sign_kr": meta["kr"],
+            "sign_ja": str(item["name"]).strip(),
+            "sign_key": meta["key"],
+            "content_ja": _mezamashi_text(item.get("text")),
+            "lucky_color_ja": _mezamashi_text(item.get("color")),
+            "lucky_item_ja": person or point,
+        }
+        if person:
+            entry["lucky_person_ja"] = person
+        if point:
+            entry["lucky_point_ja"] = point
+        for field, key in (("lucky_menu_ja", "menu"), ("advice_ja", "advice")):
+            value = _mezamashi_text(item.get(key))
+            if value:
+                entry[field] = value
+        detail[meta["kr"]] = entry
+    return detail
+
+
+def _is_full_ranking(detail: dict) -> bool:
+    return len(detail) == 12 and sorted(e["rank"] for e in detail.values()) == list(range(1, 13))
+
+
+def fetch_mezamashi_today(date_iso: str) -> str:
+    """예비 사이트를 오늘자로 갱신될 때까지 확인해서 데이터(JSON 텍스트)를 돌려준다.
+
+    06:01 정기 실행은 평일/주말 폴링이 끝나면 07시 전후라, 07시 이후에 갱신되는 이 사이트는
+    한 번만 보면 놓치기 쉽다. 그래서 POLL_DEADLINE_KST까지 5분 간격으로 기다린다.
+    일요일은 방송이 없어서 한 번만 본다. 날짜가 오늘이고 별자리 12개가 순위 1~12로 온전할 때만 인정한다.
+    """
+    config = SIGN_CONFIG["mezamashi"]
+    is_sunday = datetime.strptime(date_iso, "%Y-%m-%d").weekday() == 6
+    print(f"🆘 예비 사이트(めざましテレビ) 확인 — {config['json_url']}")
+
+    consecutive_errors = 0
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            r = requests.get(config["json_url"], timeout=20, headers={
+                "User-Agent": "Mozilla/5.0 (compatible; ohaasa-daily-discord)",
+                "Cache-Control": "no-cache",
+            })
+            r.raise_for_status()
+            text = r.content.decode("utf-8-sig")
+            data = json.loads(text)
+        except Exception as e:
+            consecutive_errors += 1
+            print(f"⚠️  예비 사이트 접속 에러 (연속 {consecutive_errors}/{MAX_CONSECUTIVE_ERRORS}): {type(e).__name__}: {e}")
+            if consecutive_errors >= MAX_CONSECUTIVE_ERRORS:
+                raise
+            time.sleep(ERROR_RETRY_INTERVAL)
+            continue
+        consecutive_errors = 0
+
+        page_iso = _mezamashi_date_iso(data)
+        if page_iso == date_iso:
+            detail = parse_mezamashi(text)
+            if not _is_full_ranking(detail):
+                raise RuntimeError(f"예비 사이트 순위 12개를 온전히 읽지 못함 ({len(detail)}개)")
+            print(f"✅ 예비 사이트 오늘자({date_iso}) 확인 (시도 {attempt}회) — 이 사이트로 진행")
+            return text
+
+        shown = page_iso or "날짜 못 읽음"
+        if is_sunday:
+            raise RuntimeError(f"예비 사이트도 오늘자 아님 (페이지 {shown}) — 일요일은 방송이 없어 대기 생략")
+        if attempt == MAX_RETRIES or _poll_deadline_passed(RETRY_INTERVAL):
+            deadline = f"{POLL_DEADLINE_KST[0]:02d}:{POLL_DEADLINE_KST[1]:02d}"
+            raise RuntimeError(f"예비 사이트도 오늘자로 갱신되지 않음 (페이지 {shown}, 대기 마감 KST {deadline}, 시도 {attempt}회)")
+        print(f"⏳ 예비 사이트 아직 갱신 전 (페이지 {shown}, 시도 {attempt}회) — {RETRY_INTERVAL}초 대기")
+        time.sleep(RETRY_INTERVAL)
+
+    raise RuntimeError("예비 사이트 접속 재시도 횟수 초과")
+
+
 def _read_html_file(path: str) -> str:
     """저장된 HTML 파일을 읽는다. 브라우저 저장본은 보통 UTF-8이고, 아니면 일본어 인코딩(cp932)을 시도한다."""
     with open(path, "rb") as f:
@@ -453,6 +576,8 @@ def get_html_with_fallback(mode: str, date_iso: str):
       1) 기준 사이트(평일이면 평일, 주말이면 주말)를 폴링하며 크롤링
       2) 실패하면(갱신 안 됨·접속 에러) 반대쪽 사이트가 오늘자로 갱신돼 있는지 확인 후 그쪽으로 진행
       3) 그것도 안 되면 FALLBACK_DIR의 오늘 날짜 HTML로 대체 (기존 동작)
+      4) 그것도 없으면 예비 사이트(めざましテレビ 占い, mode="mezamashi")가 오늘자인지 KST 07:30까지 확인
+         — html 자리에 JSON 텍스트가 들어간다 (parse_horoscope_detail이 mode로 구분)
 
     반환: (mode, html, from_fallback). mode는 실제로 쓴 사이트 기준이다(2·3단계면 바뀔 수 있음).
     모두 실패하면 원래 크롤링 예외를 그대로 다시 던진다 (등록 서버 채널에는 아무것도 보내지 않는다).
@@ -484,8 +609,20 @@ def get_html_with_fallback(mode: str, date_iso: str):
         # 3단계: manual_html/ 의 오늘 날짜 HTML (기존 동작)
         fallback, reason = load_fallback_html(date_iso)
         if fallback is None:
+            # 4단계: 예비 사이트(めざましテレビ) — 다른 프로그램이지만 오늘 순위를 보낼 수 있다
+            meza_info = {"meza_url": SIGN_CONFIG["mezamashi"]["url"]}
+            try:
+                meza_text = fetch_mezamashi_today(date_iso)
+            except Exception as meza_error:
+                meza_info["meza_reason"] = f"{type(meza_error).__name__}: {meza_error}"
+                print(f"⚠️  예비 사이트 대체 불가 — {meza_info['meza_reason']}")
+            else:
+                _notify_crawl("mezamashi_ok", error=error_text, fallback_reason=reason,
+                              route=_route_label(mode), **alt_info, **meza_info, **common)
+                return "mezamashi", meza_text, False
+
             _notify_crawl("all_failed", error=error_text, fallback_reason=reason, run_key=date_iso,
-                          route=_route_label(mode), **alt_info, **common)
+                          route=_route_label(mode), **alt_info, **meza_info, **common)
             crawl_error.monitor_notified = True  # 진입점에서 모니터링 알림을 중복으로 보내지 않도록
             raise
         fb_mode, fb_html, fb_path = fallback
@@ -690,6 +827,8 @@ def parse_weekend(soup, config):
 
 
 def parse_horoscope_detail(html, mode):
+    if mode == "mezamashi":
+        return parse_mezamashi(html)  # 예비 사이트는 HTML이 아니라 JSON 텍스트
     soup = BeautifulSoup(html, "html.parser")
     config = SIGN_CONFIG[mode]
     return parse_weekday(soup, config) if mode == "weekday" else parse_weekend(soup, config)
@@ -708,9 +847,12 @@ def enrich_with_translation(detail: dict, mode: str, translator: Translator) -> 
         items_to_translate.append((sign_kr, "content", entry.get("content_ja", "")))
         # ⭐ 평일/주말 공통: lucky_item 번역
         items_to_translate.append((sign_kr, "lucky_item", entry.get("lucky_item_ja", "")))
-        # 주말만: lucky_color 추가
-        if mode == "weekend":
+        # 주말·예비 사이트: lucky_color 추가
+        if mode in ("weekend", "mezamashi"):
             items_to_translate.append((sign_kr, "lucky_color", entry.get("lucky_color_ja", "")))
+        # 예비 사이트 12위: 럭키 메뉴
+        if entry.get("lucky_menu_ja"):
+            items_to_translate.append((sign_kr, "lucky_menu", entry["lucky_menu_ja"]))
 
     texts = [t for _, _, t in items_to_translate]
     print(f"📝 번역 요청: {sum(1 for t in texts if t)}건 (빈 텍스트 제외)")
@@ -825,7 +967,7 @@ def send_discord(message, mode, run_key=None):
         "description": message,
         "color": 0x9B59B6,
         "url": "https://x.com/Hi_Ohaasa",
-        "footer": {"text": f"{get_date_display()} · {'평일' if mode == 'weekday' else '주말'} 기준"},
+        "footer": {"text": f"{get_date_display()} · {MODE_LABEL.get(mode, mode)} 기준"},
     }
 
     # ⭐ 3단계: 웹훅 제거 — 아래 블록 전체 주석 처리 (삭제 아님, 복원 가능)
@@ -911,7 +1053,7 @@ if __name__ == "__main__":
         if not getattr(e, "monitor_notified", False):
             # 크롤링 이후 단계(파싱·번역·저장 등)의 실패는 아직 알리지 않았으니 모니터링 채널로 보낸다
             _notify_crawl("run_failed", error=f"{type(e).__name__}: {e}",
-                          target_label="주말" if mode == "weekend" else "평일",
+                          target_label=MODE_LABEL.get(mode, mode),
                           target_url=SIGN_CONFIG[mode]["url"], date_display=get_date_display(),
                           run_key=date_iso)
         raise

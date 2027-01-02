@@ -77,6 +77,14 @@ def build_sign_block(sign: dict) -> str:
           <span style="color:#aaa;">({esc(sign.get('lucky_item_ja'))})</span></td>
       </tr>""")
 
+    if sign.get("lucky_menu_ja") or sign.get("lucky_menu_ko"):
+        rows.append(f"""
+      <tr>
+        <td style="padding:5px 10px; color:#888;">🍽️ 메뉴</td>
+        <td style="padding:5px 10px;">{esc(sign.get('lucky_menu_ko'))}
+          <span style="color:#aaa;">({esc(sign.get('lucky_menu_ja'))})</span></td>
+      </tr>""")
+
     ratings = sign.get("ratings") or {}
     if ratings:
         stars_line = " &nbsp;&nbsp; ".join(
@@ -118,7 +126,7 @@ def main():
             latest = json.load(f)
 
         date_str = latest.get("date", "?")
-        mode_str = "평일" if latest.get("mode") == "weekday" else "주말"
+        mode_str = {"weekday": "평일", "weekend": "주말", "mezamashi": "예비(메자마시)"}.get(latest.get("mode"), "주말")
         signs = sorted(
             latest.get("signs", {}).values(),
             key=lambda s: s.get("rank", 99),
