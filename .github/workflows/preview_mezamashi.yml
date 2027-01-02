@@ -1,0 +1,25 @@
+name: Preview Spare Site (Mezamashi)
+
+# 예비 사이트(めざましテレビ)로 대체됐을 때 나갈 메시지를 테스트 채널에서만 미리 본다.
+# 데이터 저장·커밋·등록 서버 발송은 하지 않는다.
+on:
+  workflow_dispatch:
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install playwright beautifulsoup4 requests pynacl   # main.py import용 (브라우저 설치는 불필요)
+
+      - name: Send mezamashi preview to test channel
+        env:
+          TEST_DISCORD_WEBHOOK: ${{ secrets.TEST_DISCORD_WEBHOOK }}
+          DEEPL_API_KEY:        ${{ secrets.DEEPL_API_KEY }}
+        run: python test/preview_mezamashi.py
