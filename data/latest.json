@@ -1,224 +1,170 @@
 {
-  "date": "2026-12-31",
-  "mode": "weekend",
-  "source_url": "https://www.tv-asahi.co.jp/goodmorning/uranai/",
-  "updated_at_kst": "2026-12-31T06:57:21",
+  "date": "2027-01-02",
+  "mode": "mezamashi",
+  "source_url": "https://mezamashi.media/feature/chiikawa-fortune-daily",
+  "updated_at_kst": "2027-01-02T09:40:02",
   "signs": {
-    "양자리": {
-      "rank": 11,
-      "sign_kr": "양자리",
-      "sign_ja": "おひつじ座",
-      "sign_key": "ohitsuji",
-      "content_ja": "雑用がありすぎてイライラモード。無理をせず、できることから一つずつ。半分でも終えたらＯＫ。家族と一緒にだんらんを。",
-      "lucky_color_ja": "黒",
-      "lucky_item_ja": "宝くじ",
-      "ratings": {
-        "money": 3,
-        "love": 3,
-        "work": 1,
-        "health": 2
-      },
-      "content_ko": "할 일이 너무 많아서 짜증이 나네요. 무리하지 말고, 할 수 있는 일부터 하나씩 해나가세요. 절반만 끝내도 괜찮아요. 가족과 함께 화기애애한 시간을 보내세요.",
-      "lucky_item_ko": "복권",
-      "lucky_color_ko": "검정"
-    },
-    "황소자리": {
-      "rank": 8,
-      "sign_kr": "황소자리",
-      "sign_ja": "おうし座",
-      "sign_key": "ousi",
-      "content_ja": "今年一年をゆっくり振り返ってみましょう。思い出がたくさん浮かんできそう。写真を整理するのもおすすめ。",
-      "lucky_color_ja": "緑",
-      "lucky_item_ja": "洋菓子",
-      "ratings": {
-        "money": 3,
-        "love": 3,
-        "work": 4,
-        "health": 2
-      },
-      "content_ko": "올 한 해를 천천히 되돌아봅시다. 추억이 많이 떠오를 것 같네요. 사진을 정리해 보는 것도 추천합니다.",
-      "lucky_item_ko": "서양 과자",
-      "lucky_color_ko": "초록"
-    },
     "쌍둥이자리": {
       "rank": 1,
       "sign_kr": "쌍둥이자리",
       "sign_ja": "ふたご座",
       "sign_key": "futago",
-      "content_ja": "地元の行事を手伝うと◎。心温まる体験ができて、満足のいく一日に。世話をしてあげた人からは、うれしいお返しが。",
-      "lucky_color_ja": "オレンジ色",
-      "lucky_item_ja": "かがり火",
-      "ratings": {
-        "money": 5,
-        "love": 4,
-        "work": 5,
-        "health": 5
-      },
-      "content_ko": "지역 행사를 돕는 것은 정말 좋습니다. 마음이 따뜻해지는 경험을 할 수 있고, 만족스러운 하루가 될 것입니다. 도움을 준 사람으로부터 기쁜 보답을 받게 될 것입니다.",
-      "lucky_item_ko": "모닥불",
-      "lucky_color_ko": "주황색"
+      "content_ja": "年始早々楽しい計画を立てられそう。幅広い人たちと交流で情報キャッチ。",
+      "lucky_color_ja": "グレー",
+      "lucky_item_ja": "字がきれいな人",
+      "lucky_person_ja": "字がきれいな人",
+      "lucky_point_ja": "たこ焼き",
+      "advice_ja": "新年会に行く",
+      "content_ko": "새해가 시작되자마자 즐거운 계획을 세울 수 있을 것 같다. 다양한 사람들과 교류하며 정보를 얻을 수 있다.",
+      "lucky_item_ko": "글씨를 예쁘게 쓰는 사람",
+      "lucky_color_ko": "회색"
     },
     "게자리": {
-      "rank": 12,
+      "rank": 2,
       "sign_kr": "게자리",
       "sign_ja": "かに座",
       "sign_key": "kani",
-      "content_ja": "邪魔が入りやすく、はかどらない時。予定外の雑用を頼まれるケースも。時間を決めて行動し、夜はのんびりしましょう。",
-      "lucky_color_ja": "白",
-      "lucky_item_ja": "マフラー",
-      "ratings": {
-        "money": 2,
-        "love": 3,
-        "work": 1,
-        "health": 2
-      },
-      "content_ko": "방해받기 쉬워 일이 잘 풀리지 않을 때입니다. 예정에 없던 잡일을 부탁받는 경우도 있습니다. 시간을 정해두고 행동하고, 밤에는 여유롭게 보내세요.",
-      "lucky_item_ko": "목도리",
-      "lucky_color_ko": "흰색"
-    },
-    "사자자리": {
-      "rank": 6,
-      "sign_kr": "사자자리",
-      "sign_ja": "しし座",
-      "sign_key": "sisi",
-      "content_ja": "予定通りに進まなくても焦りは禁物。新年を迎える準備を楽しむと良さそう。二年参りをするのも運気を上げる秘訣です。",
-      "lucky_color_ja": "シルバー",
-      "lucky_item_ja": "おせち料理",
-      "ratings": {
-        "money": 4,
-        "love": 4,
-        "work": 3,
-        "health": 3
-      },
-      "content_ko": "일정이 계획대로 진행되지 않더라도 조바심을 내서는 안 됩니다. 새해를 맞이할 준비를 즐기는 것이 좋을 것 같습니다. 새해 첫날 두 번 참배하는 것도 운을 높이는 비결입니다.",
-      "lucky_item_ko": "오세치 요리",
-      "lucky_color_ko": "실버"
+      "content_ja": "大勢で食卓を囲み絶好調。正月らしい華やかさが鍵。",
+      "lucky_color_ja": "レッド",
+      "lucky_item_ja": "着物",
+      "lucky_point_ja": "着物",
+      "content_ko": "많은 사람이 식탁을 둘러싸고 화기애애한 분위기. 설날다운 화려함이 핵심이다.",
+      "lucky_item_ko": "기모노",
+      "lucky_color_ko": "레드"
     },
     "처녀자리": {
-      "rank": 4,
+      "rank": 3,
       "sign_kr": "처녀자리",
       "sign_ja": "おとめ座",
       "sign_key": "otome",
-      "content_ja": "来年のスケジュールを調整。行きたい場所や、やりたいことをリストアップ。ワクワクしつつプランを立てて年越しを。",
-      "lucky_color_ja": "黄色",
-      "lucky_item_ja": "蕎麦",
-      "ratings": {
-        "money": 3,
-        "love": 4,
-        "work": 5,
-        "health": 4
-      },
-      "content_ko": "내년 일정을 조정한다. 가고 싶은 곳이나 하고 싶은 일을 목록으로 정리한다. 설레는 마음으로 계획을 세우며 새해를 맞이한다.",
-      "lucky_item_ko": "메밀국수",
-      "lucky_color_ko": "노란색"
-    },
-    "천칭자리": {
-      "rank": 3,
-      "sign_kr": "천칭자리",
-      "sign_ja": "てんびん座",
-      "sign_key": "tenbin",
-      "content_ja": "片付けを終え、すがすがしい気分に。書類や手紙も整理するとスッキリ。頑張った自分にはご褒美をプレゼント。",
-      "lucky_color_ja": "青",
-      "lucky_item_ja": "贈り物",
-      "ratings": {
-        "money": 4,
-        "love": 5,
-        "work": 5,
-        "health": 3
-      },
-      "content_ko": "정리를 마치고 상쾌한 기분이 든다. 서류와 편지도 정리하니 마음이 후련하다. 열심히 노력한 나 자신에게 선물을 주자.",
-      "lucky_item_ko": "선물",
-      "lucky_color_ko": "파랑"
-    },
-    "전갈자리": {
-      "rank": 9,
-      "sign_kr": "전갈자리",
-      "sign_ja": "さそり座",
-      "sign_key": "sasori",
-      "content_ja": "大みそかは浄化がテーマに。モヤモヤした問題に決着をつけて年越しを。ひとりで抱えず周囲に相談すると良さそう。",
-      "lucky_color_ja": "赤",
-      "lucky_item_ja": "ポチ袋",
-      "ratings": {
-        "money": 3,
-        "love": 3,
-        "work": 3,
-        "health": 2
-      },
-      "content_ko": "섣달그믐날은 ‘정화’를 주제로 삼아보세요. 마음 한구석에 맴도는 문제를 해결하고 새해를 맞이하세요. 혼자서 짊어지지 말고 주변 사람들에게 상담해 보는 것이 좋을 것 같습니다.",
-      "lucky_item_ko": "세뱃돈 봉투",
-      "lucky_color_ko": "빨강"
-    },
-    "사수자리": {
-      "rank": 5,
-      "sign_kr": "사수자리",
-      "sign_ja": "いて座",
-      "sign_key": "ite",
-      "content_ja": "スポーツをするのに最適。家にこもらず外で過ごすとさらにやる気がアップ。寒冷地では寒さ対策を忘れずに。",
-      "lucky_color_ja": "水色",
-      "lucky_item_ja": "靴下",
-      "ratings": {
-        "money": 3,
-        "love": 3,
-        "work": 4,
-        "health": 5
-      },
-      "content_ko": "스포츠를 즐기기에 안성맞춤입니다. 집에 틀어박혀 있지 말고 밖에서 시간을 보내면 의욕이 더욱 높아집니다. 추운 지역에서는 방한 대책을 잊지 마세요.",
-      "lucky_item_ko": "양말",
+      "content_ja": "慌ただしくも充実する1日。実現に向けて目標を話そう。",
+      "lucky_color_ja": "ライトブルー",
+      "lucky_item_ja": "ダウンコート",
+      "lucky_point_ja": "ダウンコート",
+      "content_ko": "바쁘지만 알찬 하루. 목표를 실현하기 위해 이야기를 나눠 봅시다.",
+      "lucky_item_ko": "다운 코트",
       "lucky_color_ko": "하늘색"
     },
-    "염소자리": {
-      "rank": 10,
-      "sign_kr": "염소자리",
-      "sign_ja": "やぎ座",
-      "sign_key": "yagi",
-      "content_ja": "周囲に振り回されてグッタリ。疲れたら予定は早めに切り上げてＯＫ。来年のプランや予定を考えてください。",
-      "lucky_color_ja": "茶色",
-      "lucky_item_ja": "氏神様",
-      "ratings": {
-        "money": 2,
-        "love": 3,
-        "work": 2,
-        "health": 3
-      },
-      "content_ko": "주변 상황에 휘둘려 기진맥진해졌네요. 피곤하면 일정은 일찍 마무리해도 괜찮습니다. 내년 계획이나 일정을 생각해 보세요.",
-      "lucky_item_ko": "지역 수호신",
-      "lucky_color_ko": "갈색"
-    },
     "물병자리": {
-      "rank": 2,
+      "rank": 4,
       "sign_kr": "물병자리",
       "sign_ja": "みずがめ座",
       "sign_key": "mizugame",
-      "content_ja": "大切な人と愛情を再確認できる出来事が。ロマンチックなデートを満喫。プロポーズの言葉が聞ける可能性大。",
-      "lucky_color_ja": "ピンク",
-      "lucky_item_ja": "ドラマ",
-      "ratings": {
-        "money": 5,
-        "love": 5,
-        "work": 4,
-        "health": 4
-      },
-      "content_ko": "소중한 사람과 사랑을 다시 확인할 수 있는 일이 생길 것입니다. 로맨틱한 데이트를 만끽하세요. 프로포즈를 들을 가능성이 매우 높습니다.",
-      "lucky_item_ko": "드라마",
-      "lucky_color_ko": "분홍색"
+      "content_ja": "シンプル思考で評価UP。朝の運動で気分スッキリ。",
+      "lucky_color_ja": "グリーン",
+      "lucky_item_ja": "モノクロ写真",
+      "lucky_point_ja": "モノクロ写真",
+      "content_ko": "간단한 사고방식으로 평가 상승. 아침 운동으로 기분 상쾌.",
+      "lucky_item_ko": "흑백 사진",
+      "lucky_color_ko": "그린"
+    },
+    "염소자리": {
+      "rank": 5,
+      "sign_kr": "염소자리",
+      "sign_ja": "やぎ座",
+      "sign_key": "yagi",
+      "content_ja": "友人と語り合い関係強化。柔軟な発想で情報収集を。",
+      "lucky_color_ja": "オレンジ",
+      "lucky_item_ja": "数の子",
+      "lucky_point_ja": "数の子",
+      "content_ko": "친구와 대화를 나누며 관계를 다지세요. 유연한 사고방식으로 정보를 수집하세요.",
+      "lucky_item_ko": "명란알",
+      "lucky_color_ko": "오렌지"
+    },
+    "양자리": {
+      "rank": 6,
+      "sign_kr": "양자리",
+      "sign_ja": "おひつじ座",
+      "sign_key": "ohitsuji",
+      "content_ja": "将来の夢を共有し一歩前進。懐かしい人への連絡がカギ。",
+      "lucky_color_ja": "パープル",
+      "lucky_item_ja": "抹茶",
+      "lucky_point_ja": "抹茶",
+      "content_ko": "미래의 꿈을 나누며 한 걸음 전진. 그리운 사람에게 연락하는 것이 핵심.",
+      "lucky_item_ko": "말차",
+      "lucky_color_ko": "퍼플"
     },
     "물고기자리": {
       "rank": 7,
       "sign_kr": "물고기자리",
       "sign_ja": "うお座",
       "sign_key": "uo",
-      "content_ja": "買い物やグルメに推し活とにぎやか。好きなことだけをして有終の美を飾りましょう。掃除は水回りをキレイにして。",
-      "lucky_color_ja": "ネイビー",
-      "lucky_item_ja": "露店",
-      "ratings": {
-        "money": 3,
-        "love": 3,
-        "work": 3,
-        "health": 4
-      },
-      "content_ko": "쇼핑과 맛집 탐방, 팬 활동 등으로 활기찬 나날을 보내세요. 좋아하는 일만 하며 마지막을 아름답게 장식합시다. 청소는 물이 닿는 곳을 깨끗이 정리해 주세요.",
-      "lucky_item_ko": "노점",
-      "lucky_color_ko": "네이비"
+      "content_ja": "年末からの疲れが出そう。軽い食事で体をリセット。",
+      "lucky_color_ja": "イエロー",
+      "lucky_item_ja": "クラシック音楽",
+      "lucky_point_ja": "クラシック音楽",
+      "content_ko": "연말부터 쌓인 피로가 몰려올 것 같다. 가벼운 식사로 몸을 리셋하자.",
+      "lucky_item_ko": "클래식 음악",
+      "lucky_color_ko": "노란색"
+    },
+    "황소자리": {
+      "rank": 8,
+      "sign_kr": "황소자리",
+      "sign_ja": "おうし座",
+      "sign_key": "ousi",
+      "content_ja": "力みすぎて対立するかも。素直な言葉で関係修復を。",
+      "lucky_color_ja": "ブルー",
+      "lucky_item_ja": "ニットバッグ",
+      "lucky_point_ja": "ニットバッグ",
+      "content_ko": "너무 힘을 주다 보면 대립할 수도 있습니다. 솔직한 말로 관계를 회복하세요.",
+      "lucky_item_ko": "니트 가방",
+      "lucky_color_ko": "파랑"
+    },
+    "사자자리": {
+      "rank": 9,
+      "sign_kr": "사자자리",
+      "sign_ja": "しし座",
+      "sign_key": "sisi",
+      "content_ja": "つい文句を言って後悔。広い心で受け止めよう。",
+      "lucky_color_ja": "ホワイト",
+      "lucky_item_ja": "みかん",
+      "lucky_point_ja": "みかん",
+      "content_ko": "무심코 불평을 했다가 후회했다. 너그러운 마음으로 받아들이자.",
+      "lucky_item_ko": "귤",
+      "lucky_color_ko": "화이트"
+    },
+    "사수자리": {
+      "rank": 10,
+      "sign_kr": "사수자리",
+      "sign_ja": "いて座",
+      "sign_key": "ite",
+      "content_ja": "積極的な行動が逆効果に。押すより引く姿勢が大切。",
+      "lucky_color_ja": "ピンク",
+      "lucky_item_ja": "新しい財布",
+      "lucky_point_ja": "新しい財布",
+      "content_ko": "적극적인 행동이 역효과를 낳는다. 밀어붙이기보다 한 발 물러서는 태도가 중요하다.",
+      "lucky_item_ko": "새로운 지갑",
+      "lucky_color_ko": "분홍색"
+    },
+    "전갈자리": {
+      "rank": 11,
+      "sign_kr": "전갈자리",
+      "sign_ja": "さそり座",
+      "sign_key": "sasori",
+      "content_ja": "何げない言葉でトラブル。会話は普段以上に慎重に。",
+      "lucky_color_ja": "ブラック",
+      "lucky_item_ja": "スポーツウエア",
+      "lucky_point_ja": "スポーツウエア",
+      "content_ko": "사소한 말 한마디로 문제가 생길 수 있습니다. 대화는 평소보다 더 신중하게 하세요.",
+      "lucky_item_ko": "스포츠 의류",
+      "lucky_color_ko": "블랙"
+    },
+    "천칭자리": {
+      "rank": 12,
+      "sign_kr": "천칭자리",
+      "sign_ja": "てんびん座",
+      "sign_key": "tenbin",
+      "content_ja": "理想を追い求め予算や時間オーバー。細かい不満は大目に見て乗り切ろう。",
+      "lucky_color_ja": "ベージュ",
+      "lucky_item_ja": "海外旅行中の友達",
+      "lucky_person_ja": "海外旅行中の友達",
+      "lucky_point_ja": "和菓子",
+      "lucky_menu_ja": "鶏の水炊き",
+      "advice_ja": "笑顔で乾杯する",
+      "content_ko": " 이상을 쫓다 보니 예산과 시간을 초과했다. 사소한 불만은 눈감아 주고 이겨내자.",
+      "lucky_item_ko": "해외여행 중인 친구",
+      "lucky_color_ko": "베이지",
+      "lucky_menu_ko": "닭 미즈타키"
     }
   }
 }
